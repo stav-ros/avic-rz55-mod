@@ -1,0 +1,1242 @@
+table	sha1_of_japanese	english
+shortened	ee6037e3e3cc17f7	g
+shortened	9ff50f1e74efac26	D
+shortened	d7ecf9e6c232aa60	c
+shortened	4670a8e0d21a624c	c
+shortened	4e18bb407f6e9444	REV/FF
+shortened	2ea1aa935605bfe6	Yu
+shortened	e3cc70bba804a579	yo
+shortened	e178add570f377fa	Ah
+shortened	e6f0f739785742cd	Yo
+shortened	822f8a251daa58e1	V
+shortened	9e3bd2f60e42c11b	g
+shortened	49a08f4f85347015	g
+shortened	f1ec5f959e75412b	Z
+shortened	f9af846fbb819b47	Alt.
+shortened	2383ce030344465a	IC B/E
+shortened	0917561ca0d6b43e	Back to rte in %3dm
+shortened	ed023e046e33eee5	New route in %3dm
+shortened	2c4c397968bfeeb8	No
+shortened	8a14ca2b635e3eb6	Wind
+shortened	f15c6998f2f4cc9b	N
+shortened	cf48984f076acbd7	NNE
+shortened	888d893180294169	ENE
+shortened	d265ca59ed63c357	E
+shortened	98eb5e83061484dd	ESE
+shortened	d30eb5bb1c231646	SE
+shortened	fbf6d98910d75191	SE
+shortened	db14ad9a84752b16	S
+shortened	2432dc2e135c4f8b	SW
+shortened	c2373fb2748d1a6a	SW
+shortened	026c36e3fa629975	WSW
+shortened	b7ee07aa2b757aa5	W
+shortened	f17ec00afabd194a	NW
+shortened	4767ff44b6171c64	NNW
+shortened	90fd3183d71026a8	~
+shortened	8051d2ea3dddf3ca	A
+shortened	29ce0a95c5081c4d	D
+shortened	2c51731f507d6586	Orig
+shortened	a06eee7dc9a500ce	Sat
+shortened	d73c0f92f9217760	Back to rte in %dm
+shortened	35187e04e20abd73	New route in %dm
+shortened	7f6c445810174632	N
+shortened	9d64df4c0b473d35	Set reg scale
+shortened	1c4796941e2bc7cc	No SA/PA ahead
+shortened	5a1f680bcf6d10cc	Facility limit. Press \u001b[sym:880<88, 26>(0, 0)]
+shortened	e0ef1be393d50eeb	Facility limit
+shortened	fd002eac5f1f4033	Reg. near %s
+shortened	d15c16952ea2d2f2	No info before here. \u001b[sym:880<88, 26>(0, 0)]
+shortened	8c6c1edb44add67e	Search failed: too far
+shortened	59c0803e55316e6d	Search failed: close
+shortened	59bf077273788ace	Search failed: road restricted
+shortened	b4eb352dbfe33114	Search failed: time limits. Ignore & retry?
+shortened	17b17f4ec40ba82b	Search failed: no road
+shortened	1a7172738764b3cf	Search failed: no road near dest/dep
+shortened	051284328dc4f926	This route is cancelled?
+shortened	ad2ae08f0954ef76	Points are >%skm from rte
+shortened	f77b5e927fc24314	No date/time: ignoring restrictions
+shortened	af90578850bac3cc	Not pinpoint. Showing nearby area. OK?
+shortened	c2718ffad9449b0f	Not pinpoint. Showing nearby area. OK?
+shortened	b6878e8d0eeb9bf2	Not pinpoint. Shows city office pt?
+shortened	142e6cae0ddc090b	Not pinpoint. Search rte to nearby area?
+shortened	5fb1b1250ade5d1b	Not pinpoint. Search rte to nearby area?
+shortened	708c7dfd26dc3926	Not pinpoint. Search rte to city office?
+shortened	a941eb93070aae3b	No search rd nearby
+shortened	b41d8cd959f79abd	Not pinpoint. Use nearby points?
+shortened	eb113912357335f6	Not pinpoint. Use a nearby point?
+shortened	c2c104bcd5ed4f83	Not pinpoint. Use rep. point (city office)?
+shortened	1dc92feb759969b8	Delete guided rte?
+shortened	2780fa71e33e53df	Not found. Showing nearby
+shortened	3bd99ba61d4aafa9	No data nearby
+shortened	1d2eb9e5dbe38b31	Search end: >10,000
+shortened	57f937e740ddc79f	Show facilities
+shortened	a549f23ba5cf5be5	Not pinpoint. Shows office for area %s?
+shortened	95f9578da3ccada3	Not pinpoint. Use office for area %s?
+shortened	45c8f8b945318add	Load plan? Takes a few min.
+shortened	3c2b41f5dd2db82f	Plan limit. Delete some, reload.\nDrive %d/%d, Base %d/%d loaded
+shortened	d380853cb4a268d3	Plan load cancel
+shortened	1395d9ac64f78ebb	Delete plan %4d/%d/%d?
+shortened	134ab2de3cf0ed52	Run the drive plan?
+shortened	c78974bcd35eff71	Can't set: date passed
+shortened	487e3344fd5c4d56	After %d/%d?
+shortened	d0ea7da591a2ee7a	Set time passed
+shortened	ccd442ef219017b3	Delete new plan?
+shortened	85c2b02b48b0694c	No plans over 24hr
+shortened	f7a3399fac791c77	No plans over 24hr. Press Enter to start guidance
+shortened	5826287c51eed930	Clear the base plan?
+shortened	4a13b2e61b756750	Reg. this place home?
+shortened	47711df885e0d939	Route search your home?
+shortened	3ca162ecaeeeea2a	SmartLoop unavailable here
+shortened	d94f0f824695ffe1	Rte Info Fail
+shortened	5faf25e6a79bb69d	Cancel dep. point?
+shortened	19e43f8f26403bac	Cancel time?
+shortened	4b11931b69d9f801	Changes 'll be canc.?
+shortened	585294322f135632	Plan limit. Delete unneeded plans
+shortened	2bda8dcaa71354ec	Delete the stop?
+shortened	f06edea6f3770a25	Max selected
+shortened	ff5f0a5a6d993366	Cancels%s Spec.?
+shortened	ff712c902b8796a4	No entry IC on rte
+shortened	a6c29f48d743ad76	No exit IC on rte
+shortened	4922cdb52844fd4c	Acq canceled
+shortened	47b6faa54c017ed8	History failed
+shortened	229e905d2f638296	Prev acq stopped
+shortened	ccd990d576a43167	No data selected. Set it
+shortened	3460581ca347b2c8	Missing vehicle weight/displacement/dimensions: some features use defaults. Fill all fields for accuracy. Fuel price needed for cost est. Continue?
+shortened	e16f003abec9ff82	Incomplete fuel/price data: no cost/CO2 est. Continue?
+shortened	31190449babb4f4a	SmartLoop setup: needs nickname & password. Get them via web customer registration if you don't have any
+shortened	5acaba63e8ba0ada	Set probe send to [OFF]? Stored data erased
+shortened	f62c7d366fb7d4ea	[Auto]=fetch SmartLoop traffic on phone connect. Charges apply. OK?
+shortened	79e15c29f910c984	[ON]=auto-repeat SmartLoop traffic fetch. Charges apply. OK?
+shortened	314ea1af0859f2ed	BT device Reg. failed.
+shortened	116078a639c02f9c	No device nearby
+shortened	4c664da97df91469	Can't search now
+shortened	9e1589b300d58a03	Enables mobile data for various info (packet charges apply; flat-rate plans may not cover it). Set up?
+shortened	b9800592f75024be	%s\nTitle: “%s”\nSend email to?
+shortened	f764d032b8a9ce89	%s /%s\nTitle: “%s”\nSend email to?
+shortened	b66434a8aa0eb5c2	Email too long (>50)
+shortened	bd2c864ebf94d073	Album limit reached
+shortened	88d6a31995dc2139	Song limit reached
+shortened	d0682973ad5485f5	Time slot taken
+shortened	9a975bc43ed89a3a	Reserv. limit. Delete some
+shortened	e053cb4192da444d	Can't edit: ran
+shortened	1cc1447326679fb2	Delete reservation?
+shortened	8d55686e56836f4b	Run it? %sch %s %s
+shortened	fb43173833d19b55	ETC OK. Expires %d/%d
+shortened	8c4d5668a27f1169	ETC card expires this month
+shortened	a33a017c4cdc454e	ETC card expired
+shortened	5051606c35dc87ad	Road closed: new route set
+shortened	cc8555aa35773774	Eco drive!
+shortened	4c66e3aefee47880	Don't overload car
+shortened	90aa17c402b4799d	Use A/C sparingly.
+shortened	c060dd1fe99fddcc	Keep safe dist.
+shortened	b5a85afef110fdec	Multiple plans set. Pick one to run
+shortened	27c8ec48398fd477	No SA/PA ahead
+shortened	8e9d834a0ca0a2d8	SA/PA limit.
+shortened	09236fdf14d755a1	Traffic rd=toll+local
+shortened	c300f785306b97ba	Traffic rd = toll only
+shortened	af56b45648b3848a	Traffic rd=local only
+shortened	bfa7e00f63f53f92	Traffic rd: hidden
+shortened	d2ea9a0b6eb648f5	ETA disp. = Dest.
+shortened	497251a31d117662	ETA disp. = Stop
+shortened	e725a7197d216388	ETA disp. = Elapsed
+shortened	f124f9ca2a5be8f2	RteAdv: traffic only
+shortened	ecfef79138c4c01c	SA/PA sent.
+shortened	0a6e1802361ffa03	Bottleneck mark: ON
+shortened	287d4bd88fd7fe55	Bottleneck mark: OFF
+shortened	43905fe395d35f94	Set to toll road
+shortened	27ede7fa641b51f0	Set to local rd
+shortened	4938cca98c3ce82b	Auto zoom = 100m
+shortened	d123593dc1f438ba	No beacon.
+shortened	6ff8b08ce5743d2e	No route guide
+shortened	98294682178ed0dc	SA/PA limit.
+shortened	d886bb138f994c9f	No SA/PA ahead
+shortened	42a642e87ea9ffee	Reg. limit.
+shortened	59b637934bfa41f5	Disable Orbis?
+shortened	67a2e57d26b34786	Toll rd nearby. Which road?
+shortened	25da25aa287b8bf2	Can't change: guided
+shortened	d0ba3bcb6b4ae53b	SD reg. file read failed. Format SD, re-register for PC link. Then enable [SD reg. confirm msg] setting & reinsert SD
+shortened	c572f54d1e6b5f41	Can't write: release write-protect
+shortened	2a741ad7e923e15d	Stops navigation to update. [Start Update]: nav unavailable until done (~%d min)
+shortened	3881ee6e914f8296	New SD data found. Upgrade? (stops recording if active) \u001b[sym:867<54, 27>(0, 0)] shows during update. Resumes if interrupted
+shortened	78ffab128af63215	New SD data found. Upgrade? \u001b[sym:867<54, 27>(0, 0)] shows during update. Resumes if interrupted
+shortened	37ccd911526d82c8	Insert update SD card 1
+shortened	be8a5bb34b3ad13d	Version read failed. Contact dealer
+shortened	ceb505cdb4845b45	For SD cards are updated\nNot avail..
+shortened	8709724625ccd08f	Update incomplete. Reinsert SD to resume
+shortened	fd56c8852c160096	Restart to continue update. [Later]=continue next start
+shortened	07942154b6e6033d	Update incomplete. Reinsert SD
+shortened	da7d38c07b3d5e7d	update inte.: data error.\nre-Acq. data.
+shortened	9c527bef9bb89131	Update stopped: data error. Retry next start
+shortened	7229c9f7f8665715	Update interrupted: error. Resumes next start
+shortened	8bd222fcaed69d90	Update stopped: sys error. Contact dealer
+shortened	4b7ce9125652b329	Update incomplete. Reinsert SD to resume
+shortened	6b1e75a66ed6b3c6	Update failed. Retry
+shortened	b56fb2a2a180525b	Wrong SD card. Insert the one used to start the update
+shortened	04a60d238699d37b	Insert update SD card 2
+shortened	8ebd193fa282506f	Update interrupted: error. Press [Resume]
+shortened	db4ea5517a30cec6	Update interrupted: error. Contact dealer. Device #: %s
+shortened	0c33a0647d85b765	Update found on server. Download via comm line? (recording will stop)
+shortened	35ba164f3e78adfd	Update found on server. Download via comm. line?
+shortened	634e6f7136c8014c	Update DL in progress. Resume? (recording will stop)
+shortened	63f76061508bd6a4	Update DL in progress. Resume?
+shortened	941965e82e55d2d1	Update check failed (comm line). Contact support. N0230FF03
+shortened	31befef253ff92c1	Update check failed (comm line). Contact dealer. N0230FF03
+shortened	2b17eb8db2da5f27	Latest full-update data is out. We recommend updating via SD card
+shortened	314fd10774238722	Server maintenance. Try later
+shortened	a9b5eee801e36353	Download failed. Resumes next start
+shortened	ca47cbd3b9083bc3	Download failed. Contact support. Code N02350109
+shortened	8e984c69e9452a7e	The version updater failed.\ncontact dealer.\n(msg code: N02350109)
+shortened	06532f22bdf6bcef	Reads orbis data?
+shortened	958426e56ceac9f4	Orbis read failed: release write-protect
+shortened	18c52a52dc6bc18c	Orbis data is read.
+shortened	1f03ad8c6f989c47	Orvis data failed.\nreacquire Orbis data.
+shortened	c9aa6fac03bd972e	Orbis read failed. Resumes next start
+shortened	0678dff9bf83ba9c	StopUpd
+shortened	aa0e9a62343f92d7	Ignore expiry
+shortened	1c9fd1bd9fbad134	Expiry=Normal
+shortened	6f879ce33afbd5b9	Save failed: SD full
+shortened	72b6c8c08140f2c5	Saving probe data. Keep power/SD on
+shortened	b3fc39321834ebf3	No viewable images
+shortened	75c745f32e0543c7	Update check failed (comm line). Contact support. N02430105
+shortened	dc580203565b6649	Update check failed (comm line). Contact dealer. N02430105
+shortened	694fd85ff344228c	Download failed. Resumes next start. If not, contact support center. N0222FFFF
+shortened	274c5742f2f5eaaa	Download failed. Resumes next start. If not, contact dealer. N0222FFFF
+shortened	b11d66428a4b565e	Download failed. Resumes next start. If not, contact support center. N02140070
+shortened	cee0af9505ca3a64	Download failed. Resumes next start. If not, contact dealer. N02140070
+shortened	ee14cb4993164782	Comm module gone
+shortened	a7382f3e3ddec3fe	Comm. in use. Disconnect/call?
+shortened	9815396898028ff0	Lang code mismatch. Retry
+shortened	542c0d194cc46f79	Searching route...
+shortened	6d57812c0e295a5a	Cancel AV view, use Hwy mode?
+shortened	9159768edc9f7d22	Cancel DTV view, use Hwy mode?
+shortened	1beac9d7f4c4cf1a	Backlight error. Contact dealer
+shortened	dd1a5a2e219f7e90	Export point.\nThis proc. may take few min?
+shortened	8d618614bc0a995e	Load point? Takes a few min.
+shortened	85cc13a0ada57c88	Exporting
+shortened	afd08fc91535202a	Loading...
+shortened	7a6846026ff0cd79	Export stopped
+shortened	c94098dd1aeb3554	Load cancelled
+shortened	898ed86faf956728	Export failed
+shortened	4051586e8d488ee5	Loc. failed.
+shortened	0d4e5f10b6d719b8	Loc. limit reached. Delete some locs, then retry
+shortened	5dc1c66a2d9cc303	SD has point data. Overwrite?
+shortened	96721eddc87c7b32	No readable file. Check SD
+shortened	960848b313705730	Rte info found on SD. Search?
+shortened	5ce7a7ee34ab7500	InfoWin = Rd name
+shortened	7e3d8a4cdf185637	InfoWin = Lat/Long
+shortened	1871c0d82e3ed26a	InfoWin = City name
+shortened	84946da99b49446f	RoadFcs
+shortened	f67790158039d3c6	NormDsp
+shortened	0d85e07a31810719	Search failed: time restricted
+shortened	2a49f4f36a14a5b9	Can't set: learning in progress. Retry after
+shortened	2cf2c8ea5f350984	Air gesture error. Contact dealer or Pioneer repair
+shortened	b33de68ee8f6446a	Air gesture error. Contact dealer
+shortened	9d9d0e499123bd39	Line failed.\ntry again later.
+shortened	a1320957d2fcf806	Off-route: can't check traffic
+shortened	d7a80d854862cec8	SD too full for MSV. Needs 30MB+ free; clear some space
+shortened	48bc5aae206a3239	urgent and important.
+shortened	49d654dac698dbee	important notice.
+shortened	c9d3ecf6a33004de	impo. notice.
+shortened	a0fd9eb402f54389	No rec: updating
+shortened	b24ca9cdd85b9f8e	Read failed: xfer limit
+shortened	47c991f31205c45e	Some plans failed: xfer limit
+shortened	f0f4f2b43ce1ebe1	Some locs failed: xfer limit
+shortened	e7b8b517e623e495	Erase data? (rankings may change)
+shortened	0724f21612af0ea4	Air gesture disabled: strong light
+shortened	2266d856db190f8e	InfoWin = AV info
+shortened	fc8fde84e177ad3b	InfoWin = DTV info
+shortened	21c7de49596917fd	InfoWin = Eco status
+shortened	83daf5e13956123c	Air gesture (outing): ON
+shortened	a93eff606acb4ece	Air gesture: OFF
+shortened	ed6b10b806f97b58	Music edit failed: release write-protect
+shortened	475499197ef12b6f	SD too full for MSV edits. Free 30MB+ to continue
+shortened	c3f53771403c867b	Music edit failed
+shortened	a132b5fd39941fbb	MSV update failed: release write-protect to use MSV/Mymix
+shortened	2d7db218b5da99dc	Battery low. Search charge spots?
+shortened	f554c156423c8bf8	No battery capacity set: range n/a
+shortened	0f896754badf891d	Range calc failed: out of range
+shortened	b209b7890d04cd54	Calculating range...
+shortened	149d35df4a080bc3	Est. range failed.
+shortened	2f2b7ae3903b2a83	Shows range at full charge. Actual range may vary
+shortened	bdc37959e392bcc9	Probe save failed: SD full
+shortened	fab86de5054556ef	Weather failed
+shortened	881da6b6b3c6fc0f	Wk weather failed
+shortened	f2b43a39f9fac848	New HUD software found.\nUpdate starts?
+shortened	9e23008f6d7e1c1b	HUD data sent
+shortened	2a58bd535dbc4b35	HUD data failed
+shortened	4ea58fee3932cb2a	Reg. scale set
+shortened	12df5a48b2d3c6cf	Emerg. alert. Switch DTV?
+shortened	cfec2333a5e0b3fd	Busy reading data...
+shortened	1cfb5e1054bf0e22	Resume HUD transfer?
+shortened	20a1cb57da6db513	Reconnecting BT: no response
+shortened	69495ec6fcc69fe5	Log record done
+shortened	7353cf8d338e6cd0	Log rec. failed
+shortened	cd655c5ac3045150	Saving UGMS..
+shortened	563ee742f0368d4a	Warm Start set OK
+shortened	767bec71b5e15f80	Warm Start failed
+shortened	932d919bdb2a2bef	Select song in [List] to resume
+shortened	14670f7a815e1331	Factory reset: erases locs/pw/settings. Continue?
+shortened	1c4d3192413c1163	Set PW auth to [Not set]? PW will reset
+shortened	a48834dd672d9a62	Restart to apply setting?
+shortened	5f12538e202e98a8	Restart to switch language?
+shortened	bf341bb503396c1e	Changing opening img...
+shortened	75ab165190c51703	Img changed. Next start
+shortened	179fca99e1d46fd0	Opening img failed
+shortened	530b240bbbb4714b	Register this point as%s?
+shortened	af20bbd46e99023a	Overwrite %s?
+shortened	54fd35ce48af0c81	Reg failed. Check ID/PW
+shortened	a2b9b0ef28e92a07	Voice input prep...
+shortened	9b50d198bb432d53	Service ended: disabled
+shortened	82c0a189178adcee	Telematics setup: needs company ID, vehicle ID, password
+shortened	3b74319e2418d491	Init reg done. Re-reg?
+shortened	24542c73dfa9885d	Deletes: course, opening img, help menu, telematics reg. Continue?
+shortened	5b28c1a4a9da0e88	Initializing... Don't use navigation during this; may fail. Restarts automatically when ready. Keep power on
+shortened	b501414c8cbc6f8d	Reg. editable
+shortened	3d2bbd4ba02fa3a9	Select ext I/O device
+shortened	d81a30e4fb17681a	reboot is needed reflect Set.?
+shortened	6b1ac5dd29a5d062	Loading Set..\nWait...
+shortened	ff56e22bb7b99c33	Config applied OK
+shortened	9a6ab9b28c84a38a	Set. file reflect. failed.
+shortened	a61001d4bd3b7803	Incomplete params may misbehave. Continue typing?
+shortened	c9c2a184340e45e4	Hard steer! Drive safe
+shortened	8a9f97c468b3f81e	SD log Func. is.\nInsert SD card.
+shortened	24c7e29dd0ab9866	Log save stopped: write err
+shortened	5283b3acd7de0ef5	Overspeed! Drive safe
+shortened	bc4ac3d38a26ea44	Hard accel! Drive safe
+shortened	c10ce5df6f266add	Hard decel! Drive safe
+shortened	afee8fd4690b56f1	Log save stopped: SD full
+shortened	ccf4b095ec5b516d	User %s: name failed (not reg.)
+shortened	2af26aab6e561635	User %s: name failed (comm err)
+shortened	75f1eb8cb44fb18d	User %s: name failed
+shortened	1a0129b727f8fb9a	Idle attenuator: ON
+shortened	45d3302ec41377a1	Idle attenuator: OFF
+shortened	05f204bc9b391239	Enter Telem. Reg. PW
+shortened	1082523b026a1768	speak again.
+shortened	c653d3f4a9b1b154	Search ignored time limits. Follow signs
+shortened	00fd1a59941e96fd	List limit: some data hidden
+shortened	08e61ebec2e84ee8	Disp failed: bad data
+shortened	c0bdde453e98eb9c	Search route to %s?
+shortened	875e3ee226e56a14	e-brake improved. Keep speed steady
+shortened	718fa82a890f28b7	Low idling. Try e-start next
+shortened	99548c3f1ece3c96	Stable accel. Try e-brake next
+shortened	c7d17b8187f746a5	eStart improved. Try e-brake
+shortened	168b983d76f2b2ae	Map code wrong. Fix it
+shortened	6258751a7c352e7d	Restart to switch settings?
+shortened	6b2b5dc3145a71d0	Restart to batch-init (business)?
+shortened	4971b6c92efcc2b2	Needs active route
+shortened	26c656cb6c63b2c0	Stop limit.
+shortened	767d14907a777a94	try again later.
+shortened	a6d22b5924e0350f	Incomplete params: some features may misbehave
+shortened	d79d78b29b558b40	Trip data upload OK
+shortened	640dd0a057427fb3	Trip data upload failed
+shortened	5ba24c93e7aa7816	Applying settings... Don't use navigation during this; may fail. Restarts auto when ready. Keep power on
+shortened	2c1143a6bae96bf5	BT PAN connection failed
+shortened	8938e758e3955ebd	Init settings & restart?
+shortened	82a2111474c0e141	New SD data found. Upgrade? Exp %d/%02d/%02d. %d left
+shortened	f8d17c7406f11f6a	Can't update: wrong SD. Contact sales
+shortened	744db8f994ec119b	Steering remote error. Check & retry
+shortened	472acb3bb8cb5c8e	Connection changed: data reset. Select function
+shortened	aeb5b25e8c8f1342	Send failed. Try later
+shortened	f6edd2b88bb3f3fd	New SD data found. Upgrade? Exp ----/--/--. %d left
+shortened	a17ea163f4fcdc87	Update done. Exp ----/--/--. %d left
+shortened	c5c1656782933e2e	Set as return point?
+shortened	717b04237d81d952	Overwrite as return pt?
+shortened	6f30f58d5341f4f7	Search rte to return pt?
+shortened	6a4484a8d30b38d1	Init failed
+shortened	3dae21a0f5c7cd94	Trip-data storage full. Check connection & upload trip data
+shortened	8c0a18b6a65e18e7	Business mode set. Remove SD. Rebooting
+shortened	b05a9a48763880c9	No voice search in hands-free call. End & retry
+shortened	9f73466176b4914f	Can't view channel. Move for signal & retry. EC22
+shortened	06ba0156787a7e87	Can't view here. Contact broadcaster. EC23
+shortened	2a0169f09437ef2c	Use [Remove] in Info menu before taking out SD, or it may be damaged
+shortened	107614b0abb8a9d2	Vibration detected. Check? (park safely first)
+shortened	9d3d80f941f6bff4	DriveRec error. See manual. (Code: %s)
+shortened	402c143a2c409ba0	Only if DriveRec is OFF
+shortened	31312e5998a5ee19	DriveRec storage low. Replace SD or delete protected file
+shortened	dfbf86d9dad10393	LatLon
+shortened	40eef8be056fa7a3	SnsrL
+shortened	40ed1873b264d985	LoadCreator backup
+shortened	772fca2aa8e0e8ec	DSRC force RX
+shortened	35991fec49445c76	DSRC uplink log
+shortened	a11f1439bcdfd7bb	PUSH/Ins/Resp
+shortened	5338f35ac58c99ee	Scouter log set
+shortened	264a0eec4bd3ff85	Force Ps Lrn
+shortened	b19242cb952c51d9	Bcn force
+shortened	d5089851b267ea04	PsMemLk
+shortened	3616ef8a04ace40e	PalAdj.
+shortened	67aac01f914f7eb4	FontCk
+shortened	35c4a3880f65d9fe	Expiry(Norm)
+shortened	f57441795f377593	DelDt
+shortened	6f9c27dbceb3a2dd	400K leak
+shortened	26d2827a2726e62b	1.6M leak
+shortened	9d71dd8a63e42f2a	(None)
+shortened	b1a1994704c4dddb	(Service)
+shortened	f70db5423d31f1c2	(ON,save:mainmedia)
+shortened	06b728368ecda323	(ON,save:SDcard)
+shortened	35819537d79e9a0c	(ON,save:USB mem)
+shortened	7dffe9efe24a49a2	(ON,read:mainmedia)
+shortened	837efae5284068eb	(ON,read:SDcard)
+shortened	392efe464c80f55c	(ON,read:USB mem)
+shortened	ec3c768a88530e96	Rd probe store
+shortened	962822770ad560f8	As drawn
+shortened	e18331c69deb7116	Map
+shortened	bcb5df49a9186d66	map
+shortened	0a917ae30199f594	CapOff
+shortened	1296fd8f19a1182c	View error Info App
+shortened	f82a67d2396b5eec	Save errs to ext
+shortened	697592865d7b55ae	RecvErr
+shortened	b03416acab308d38	Rec. error
+shortened	a1743ae57928d896	Cam debug
+shortened	90d3d0ce94ac9427	NaviDbg
+shortened	921f5ae783751c8b	Scouter log
+shortened	8ac1df22363b6959	Contents debug
+shortened	c888e5588a6193ff	SelPal.
+shortened	b46b9b0812794d9b	Save ext
+shortened	e79782f366553e96	Read ext.
+shortened	0b079c8922c90d00	NormalMap Pal.
+shortened	63e602ce59fe4ddf	CityMap Pal.
+shortened	2e39846ec39c3df2	Rte Map Pal.
+shortened	7202a7a681a04466	VICS Map Pal.
+shortened	0853b4e8b008d6dd	In/Inter transp.
+shortened	5707836827e35ff6	S:
+shortened	33c616f1e93e11fb	S
+shortened	e0e4b0ed84ddaf13	S←
+shortened	d62399eb1e267f4d	S↑
+shortened	b6033cadd6346be1	SDir
+shortened	792500ddfe694b65	S→
+shortened	aaacf0bdfebe318b	S↓
+shortened	51f5f1e556c466e6	-
+shortened	ced8f93a599b54ef	+
+shortened	1bdfd2a697aa300f	Prev
+shortened	a7fbe5e9e26ca080	Next
+shortened	59ed5f0c96df2fb1	Full
+shortened	2e09758dec631487	PalList
+shortened	1197d1e4ab7fb599	Overmap Pal.
+shortened	bfd5ae8506dcf3a2	Hwy Map Pal.
+shortened	8cc0a0748b6cef79	CrossMap Pal.
+shortened	8fa13d8e54df6e71	Pal comp adj
+shortened	c860911565bf6e24	PC card dirs
+shortened	c85a445749bd99b6	Thread pri(%d)
+shortened	01453d8623e8f214	ThrdPri
+shortened	40dc959e386b7d4c	ParamRd
+shortened	e60c0baf1a3e6627	(ON: 1 sec)
+shortened	24d11cc3af1b3da3	(ON: 3 sec)
+shortened	98a1ac6c9d7d1683	(ON: 5 sec)
+shortened	3e16c8f07c8382b3	(ON: 10 sec)
+shortened	672e8e101f5466cd	OSet
+shortened	fbf4cd7ec4119750	OInt
+shortened	c1529263e9b4a3b2	Warm Start
+shortened	e542c3d83afe6ae5	BizSet.
+shortened	2ae924954ef6c130	Note
+shortened	ab03ad82e6368a15	SelPrf
+shortened	a3a873de2d1b28b7	QckRte
+shortened	1b6aea2d149700db	name
+shortened	d23afae35b6456d5	MapCdSr
+shortened	5153f82e3ddc403f	EasyDst
+shortened	7a35ad792ed1c57d	LockOp
+shortened	368b909e7d3989de	Prsnl
+shortened	73fb41ac28ccde6a	Bus.
+shortened	42f78ef567977855	ExtI/O
+shortened	8257aa8f4d716caf	ExtCmd
+shortened	516613dd85a8f60a	adapter
+shortened	5f7c60594fbb66d4	BizInit
+shortened	992d8db8bd4425b4	1SegLog
+shortened	f51f3b3550f44097	A while
+shortened	4b9bc5d50bdfdbf8	NoGuid
+shortened	81532040d951809e	Info
+shortened	f974c15d8867681e	Int
+shortened	f362a1be7bfd50c0	RegHere
+shortened	870e98897efe9079	Spd-
+shortened	5dedb08e7cc3df15	InitSpd
+shortened	907b74f3cc69252f	Map
+shortened	24634f37871799ae	--,---
+shortened	331557b4dc5e14a4	6RteMp
+shortened	96263fdb3f4767f2	RtMap
+shortened	3e9199aab0fa13ec	6RteLst
+shortened	4128ab445e7b2e29	FerPri.
+shortened	e76fd2cd2e99671e	FerStd.
+shortened	875b44d649f6cbcb	FerAvd.
+shortened	cc3c0713cac8ac3c	Route may change on run
+shortened	68c136a908a7c339	2D Mk
+shortened	6843436e65ae9e0d	SFX
+shortened	d036ea0f0b4f41ff	cmts
+shortened	26e7c7551e762e22	Dir(Tl)
+shortened	b290429f9511c1ae	Dir(Gn)
+shortened	2074c0b395559b23	w/ cmt
+shortened	e3bde3f486eade79	no cmt
+shortened	42dc1ecf1b6b96df	%d
+shortened	dfa0e274a08771c3	+%d
+shortened	0c13a40f4ea5d7da	LScalReg
+shortened	cf61dd2cbdff1b25	+%d ty
+shortened	b976c75d058a5b4e	Spd+
+shortened	b178b1fdcfdc29fb	TrfLn
+shortened	5ef817b737fd7b08	DtlSel
+shortened	8efbd670bacb2e94	Wkdy Pk?
+shortened	a480fd361afd194d	Wkdy pk%dm
+shortened	e900e5b1dfdf1598	Wkdy pk 60m+
+shortened	b3e5464739c65576	Hol Pk?
+shortened	0881c5491ea43c7e	Hol pk%dm
+shortened	e0bab80758db1863	Hol pk 60m+
+shortened	8d288b725eae1277	~3m
+shortened	dab6d16ee06e91cf	~5m
+shortened	d05d48e32695cdc2	~15m
+shortened	6496c60925b184cd	~20m
+shortened	2d22f18b8143deb3	~25m
+shortened	f9399bf2ed4e8f0f	~30m
+shortened	27016543c3bfe059	30m+
+shortened	09449a7be9e353f6	NoDtl.
+shortened	2ccfe3c1a274c999	Info: next pg
+shortened	6aeda110051d4ea3	All
+shortened	6631569c89ecc71d	Vsts
+shortened	aef99b0ba10e9701	%d,%03d
+shortened	d7f639941e30ec19	FerryTrm
+shortened	d4921898caac9596	NearChg
+shortened	a710c882238d2813	FullAr
+shortened	9e07e7bf5eadea2f	Chg50%
+shortened	8869c676f8a8f7df	Range calc.
+shortened	847d5f4cfe034014	%dx
+shortened	6ba276eaf92cabd2	+Dest
+shortened	6919796dc2dd4188	+Dest
+shortened	c3838beadbed131f	+Stop
+shortened	9af6b23e403c06d5	Route
+shortened	50be861b74722492	Dtl.
+shortened	a77d41e1f8590cc3	DstSr
+shortened	d0b81684b7febf1d	Shop
+shortened	efa23f15534da391	RetL
+shortened	1510aab9d0918d9e	TrvEnd
+shortened	8abb2eafbcff0584	OpSt
+shortened	a719ff57d511f8bb	OpEn
+shortened	b6a811d243352ed3	Telem. Reg.
+shortened	2f187fa71634a615	Switch 500m/reg scale
+shortened	9a2385f1a47aa442	Switch 25m/reg scale
+shortened	6f9de1b0d72af5f2	100m 1-way disp ON/OFF
+shortened	0c1bdb14ef64d119	Show range
+shortened	9cbc439b4a455793	Wide/Dt
+shortened	8e918e3c57e31bfc	PwrUse\n・Veh
+shortened	038833d26c996fae	Touch [Confirm] to start. Screen closes after sensor learning
+shortened	38c3fc4be1c447d8	Hold [Store display] 2+ sec to start demo mode. Setting a route auto-starts demo
+shortened	29028163ab1d3eb9	Rem:
+shortened	120805e7a820fa0e	Updating... If interrupted, resumes next time. Don't remove SD
+shortened	28f5ee22901a8628	Sending to HUD. Keep engine on
+shortened	706ea0d332209180	PW lock:
+shortened	3c2cbd3b3ac6af37	**x
+shortened	32980d94d643cf4b	LockErr
+shortened	98d9bcb09039017d	Keep engine on. SD may be damaged
+shortened	7f6053ccb2eac3e4	Rte/Gd
+shortened	1ad479122157237d	Hwy SideMap
+shortened	6dd6bb0fee3d3a27	Auto Hwy
+shortened	5ed5ded08ee22133	Silent angle
+shortened	179516ddcb6f0087	Cong.
+shortened	1526c362851379cf	Dest(ETA/Dst)
+shortened	5ab3fbefd595ecad	Stop(ETA/Dst)
+shortened	1adadbedda273d2c	Dep/Elap
+shortened	6325c4ede7de7220	100mScl
+shortened	5cc03c8eb890f05d	50m scl
+shortened	f64ea1213fdefe7c	VGd.
+shortened	7544f49b2f3723c2	T/Fig
+shortened	f59473c30c350ab5	Toll/Gn
+shortened	a9e5a48073b861df	500m+scale
+shortened	ac576c6ed756af98	1km+
+shortened	ecc8d471c0f9880c	Map border
+shortened	1fc5a90c9b65089b	TrkDsp
+shortened	3e59148791ea23bd	AutoDel
+shortened	b3ec2bf40117ccaf	Logo scale
+shortened	cd9ebb2f13d6b449	Simp. mark
+shortened	5ee24a1a9145fe83	Bottleneck
+shortened	cfeeb521f2a63750	2D Normal FixScroll
+shortened	9c54210327077823	InfoWin
+shortened	9102f375d33fd67d	LrnRteS
+shortened	e06b3a9eb6090783	CongRteS
+shortened	ed8d1d3475a0f009	Time reg.
+shortened	23c727903071c46d	SmartIC srch
+shortened	8f9cc4ba0c9db3dd	RteAdv.
+shortened	97619fde6d7d3be9	RteAdvisor auto-rte
+shortened	42b276c79d6caff9	ETA
+shortened	d7213f70aede1128	ETA spd(Gen)
+shortened	01c610ffc8df97f1	ETA spd(Toll)
+shortened	603cd987d32635df	IntGuid
+shortened	c680207aa60cda21	ETC Guide
+shortened	5099ac11ca7d4306	AutoZm
+shortened	79f15c4cc0aeb44b	Auto angle
+shortened	8243cd8223749ca7	SigGuide
+shortened	829d63afbacfbe69	Rd. guide
+shortened	c0bb1eb10fc3fb39	Auto Silent
+shortened	9e8f6867384ecd3d	AV Intrpt
+shortened	4e283adfdb6c7f1c	Turn Lane
+shortened	addd893568f4dd52	Refresh
+shortened	5fce32aebc9faf9f	LightGd
+shortened	3cd2e3b6ca87e1a0	BcnNow
+shortened	dcc48d5987e7c2e6	TrfAuto
+shortened	0d75c7a3b1760c9f	Traffic rd
+shortened	dd339ad2a5cfaa91	TrfDsp
+shortened	109dec48f42a9c34	SmDp
+shortened	aff3ea985f377689	Blnk
+shortened	aaf4dc81934bb140	Reg.
+shortened	3734be172e91caf0	SecTime
+shortened	4c4c8f98fcf0ad50	TSyn
+shortened	5f76a98ccb0abf0c	IlmLk
+shortened	25b41a5000d1e8b1	Home
+shortened	aa5506a0880f9e26	Under 100m
+shortened	8dc9a606a9c70d23	Under 200m
+shortened	1ab3549af35809df	Under 500m
+shortened	790bcee94341a264	1km-
+shortened	3b8376691af92aee	2km+
+shortened	75b0c8e3b130cc4f	NoSmplD
+shortened	df9e6a8cee543c21	RdNm
+shortened	1d38259b6c0fdeaf	AllPt
+shortened	2efeec9daa73a7af	Gen.
+shortened	80009d302478992d	Trf+Pred
+shortened	a51cf731dbd0a996	Trf.
+shortened	2dae4714a4f4cfc8	Skip
+shortened	b824bd887324fe04	All
+shortened	83dd504c981c6cd9	Toggle SideMap for urban Hwy mode
+shortened	5b97278d17dc02e6	Toggle Hwy SideMap angle
+shortened	d29f97b8a7b8f395	Toggle auto Hwy-mode on toll rd
+shortened	0f23cdb05d84a9ac	Toggle DrvView SideMap
+shortened	8de79efdab5491a3	Toggle AV SideMap angle
+shortened	e1a177128ea2694e	Toggle DTV SideMap angle
+shortened	65dd4f5110c27609	Toggle Silent angle
+shortened	b31cd8e4973f3d19	Toggle city map when scale finer than 100m
+shortened	d6ad82313bdeceaf	Toggle 3D buildings in Sky View city maps
+shortened	2e9d61b1d9883fe9	Toggle boundary outside city map
+shortened	ab98fea843e85c3c	Set map color timing
+shortened	4372a484d4680301	Toggle track display
+shortened	efed8b4418734053	Set track del timing
+shortened	66e1c6a259587bd7	Set logo/search scale
+shortened	30ad65344547598f	Set reg. mark scale
+shortened	d7e73e1189bc4064	Toggle Disp. bott. xing mark.
+shortened	c3bf147667d610cb	Toggle fixed normal view
+shortened	cc9bfe303058ffb9	Set InfoWin contents
+shortened	814795c2e1602d84	Set Orbis alert condition
+shortened	7c0014b242f1ba7a	Set rte search ref (also for home)
+shortened	c203056174529dff	Set toll-rd use rules for rte search (+home)
+shortened	2ef1a5a134f52c87	Set ferry-route rules for rte search (+home)
+shortened	c95c89ffcb918374	Toggle learned-route use
+shortened	bdb1b7974bb402d3	Set traffic for search
+shortened	b6c0fb8dc89ef1a2	Toggle time-restrict routing
+shortened	5205619dd039da77	Toggle smart-IC routing
+shortened	35123b0d10f133b0	Toggle new-route search. [All]=+traffic/reroute hist.
+shortened	23276881f2248fba	Set route chosen if RteAdvisor exited w/o action (e.g. via current-pos button)
+shortened	e2cb7d0b2c7e8ff5	Set guide info shown
+shortened	e94ac6c8f53fdad9	Set ref. speed (no traffic pred.)
+shortened	64b9e553c45d7f9d	Set ref. speed for toll-rd ETA/Hwy-mode transit & non-predicted traffic calc
+shortened	6e12df71b83f2c8d	Select guide-map style: local intersections
+shortened	9c031e81169c1c3d	Toggle direction signs (mapped local rd)
+shortened	d9cef7b9ed35c5a2	Toggle ETC lane sign at mapped tollbooths
+shortened	d35e134402e9a7b8	Toggle auto map detail by distance to next point
+shortened	53d9ffc6720f2baa	Set DrvView angle shift. [ON]=low to high near point, [OFF]=fixed low
+shortened	2802f63e7313effc	Set next-point confirm
+shortened	f93df54ca5a5d20e	Toggle traffic-light voice cues (ignored if no light)
+shortened	9fb9d0eb551a4cb7	Toggle simple voice (dist/dir) on local rd
+shortened	9d531d0f25338ce3	Toggle auto Silent Guide at start
+shortened	3083080b53bf478b	Toggle toll-rd voice alerts
+shortened	24f4a8f320afc771	Toggle crossing alert
+shortened	1f8e700ce5cbdc02	Toggle alert: lane turns R/L ahead
+shortened	9957c65f572fe610	Toggle voice after 2hrs use
+shortened	f947401234c5d659	Toggle sunset light-on alert (off if light is on)
+shortened	c0d33a44c44830d6	Toggle eco-drive msg/voice at dest
+shortened	e7b8825035ce4c7a	Toggle auto-saved parking entry data
+shortened	527e0c9b35f90eb3	Toggle instant beacon info
+shortened	e6be16b1be065f32	Toggle auto voice: traffic ahead
+shortened	f32ef0bdb119b287	Set traffic display rd
+shortened	a6b10aad29c12cd6	Toggle display traffic info.
+shortened	1ebadecb988972a4	Toggle Disp. the smooth.
+shortened	172da2d852dd16c9	Toggle traffic blink
+shortened	cd4bf66ccd84dafa	Toggle restrict. info/zone
+shortened	419a932d1072201d	Toggle parking avail. mark
+shortened	156a7a785ad3a15b	Toggle travel time mark
+shortened	e84ff7ec4e493349	Gen:
+shortened	4fb0650d6bf9ed0c	/Hwy+Tl
+shortened	bd59500fd5669ee3	Gen.
+shortened	84802f0a2ed2d869	Pre:
+shortened	b7c6a88903d8a878	If total fuel use differs from vehicle's gauge, adjust local/highway params to match desired value
+shortened	deb0d6c7813a0a43	Van/1BOX
+shortened	b75dd578b4108867	3-no./Van/1BOX
+shortened	342c2e46962fd92f	RV/Van/1BOX
+shortened	c43925c02d409123	3-no./RV/Van/1BOX
+shortened	deb85503a157a6cc	Locked: toll road + route set
+shortened	2843886df99db403	Auto1km
+shortened	9be89ded6f577f94	Auto500m
+shortened	596a80b2a6b28671	Traf start
+shortened	98f4fe41f306cfa6	Traf cont
+shortened	7dbb8974a516983c	Toggle auto SmartLoop traffic on phone/comm. connect
+shortened	684f9147e52ebffb	Toggle auto SmartLoop traffic on comm. connect
+shortened	ca2d6d1ff468dc58	CntAcq
+shortened	c22677649a47bdd7	AcqInt
+shortened	f81f038d981233ae	[Continuous fetch]=refetch VICS/SmartLoop traffic after 1st fetch. [Interval]=refetch gap (varies by route; parens=no-route value). May interrupt BT Audio
+shortened	6d2191dcfa5e5a9f	5m(20m)
+shortened	b59eb72f5bfb12c2	20m(20m)
+shortened	6f6e86b69b31d590	30m(30m)
+shortened	a2a3a162c812d44c	Set probe-data saving to SD. [Auto(1km)/(500m)]=auto-save near home within that radius. [Manual]=save via [Save Probe Info] in Info menu
+shortened	2620ca58b0aa7f07	SetLatr
+shortened	192baef35aac99cb	DTSt
+shortened	7c6de7e0e1e85e3a	DirCor
+shortened	158d398842fa3da6	VRes
+shortened	7bacfcf632a3b816	Sand
+shortened	ca1b7dc215d61277	Serbo-Cro.
+shortened	ec8324d42b136abf	ViewLvl
+shortened	54b2b4720dba8b30	EPG pri.
+shortened	ef07296dbf855a44	ZipSet
+shortened	0d2b61308c2794f6	SwSt
+shortened	bb4bf31649ff4d0f	SyncS
+shortened	9f230a93ab97886b	Auto(-)
+shortened	63c7c1d677f9a35e	Set EPG channels: Main=key services, All=every service
+shortened	8d7dbe426e75eca6	[Recv priority]=4 tuners for broadcast. [EPG priority]=2 tuners broadcast, 2 tuners EPG
+shortened	73b5d7e367263da1	Touch all 4 corners w/pointed object (eg swab), perpendicular. Menu=done,hold=cancel
+shortened	8a1bd50eb97b1e28	Import failed. See manual
+shortened	b5e9f8a1aff09380	Hold Menu to exit. Tap Menu for settings
+shortened	d9aa41a728e84de0	Touch panel calib...
+shortened	bfda397f0832d796	Touch cross center w/ blunt object (e.g. swab). Tap Menu=back, hold=cancel
+shortened	f1dcfccb8071365a	Touch cross center to end. Tap Menu=back, hold Menu=cancel
+shortened	a8844fab6e4e97df	Del AutoRte
+shortened	b89a2abb79c98025	Erase Orbis
+shortened	85ccafaea1b73f1a	Edit
+shortened	1aaf2baac77deea2	Dir(Tl)
+shortened	14926de9968489fa	Dir(Gn)
+shortened	b39975f9691ebe03	PosC
+shortened	ca46d18a87d97925	2D Mk
+shortened	8946f2c67bd50bab	Sz/Orin
+shortened	f25f440f68821efd	+
+shortened	e6fdc85f9d782170	-
+shortened	6ddea15c9cdf4a5a	←
+shortened	9283cb3cf11c96b5	→
+shortened	e240c51b7a6a5551	LocDirCh
+shortened	75853b607bd608ad	ChgGrNm
+shortened	6c75231d83a7b587	[Edit] sets parking entry pt; [Delete] removes it
+shortened	88d18b5b27b2e5d8	Press mark change.
+shortened	2f65ae382f41fd2d	Bcn. time
+shortened	3ca71c290132722f	Set time Disp. beacon imme..
+shortened	cb303e19ca285aab	Disk may misbehave. If so, turn setting OFF
+shortened	8ab85c908724dc35	Set AV interrupt
+shortened	ba225264fe57748f	Set DTV interrupt
+shortened	8987ee4730b537c5	PtExp.
+shortened	70a45d96e0927d5a	WkdySSH
+shortened	203c8573499f660e	Erase rank
+shortened	d04b5afbc2d4ac99	Outing Launcher ON: wider map view; bring hand near for touch keys. CheckWindow ON: quick info glance
+shortened	f6924a43d298b2ce	Navi/AV switch
+shortened	8173ce406c4a73ee	Navi/DTV switch
+shortened	77d2a7473fb8c746	Chg. scale
+shortened	5723c2e4099bf1cb	Chg spot
+shortened	679ff18d2426e4bb	A/C
+shortened	2755fafdcca0b63f	PwrUnit
+shortened	a10b9e6c3f6f2825	Chg spot
+shortened	43ad17df57c8d652	Corrects pwr-use est. for A/C use. [Auto]=automatic, [Manual]=via param screen, [OFF]=no A/C correction
+shortened	3170478c8e493dd6	Clr.
+shortened	891f7e40c004a15f	Set pwr-use unit: Wh/km=per 1km, km/kWh=range per kWh
+shortened	72bf0dce1759807c	Rp/Nm
+shortened	06051d5fb456c3ba	A/C corr: + heat/- cool. Accel/decel corr: for local rd. Cruise corr: for toll rd
+shortened	d60b1d551eabbeb5	A/C
+shortened	486d51d185a9d9d8	ADCor
+shortened	8e93431d400178e9	Aft:
+shortened	2e00adbf475864a5	/C: 0
+shortened	37404c78ddb39939	AC:+%d
+shortened	8f9c4cde20316700	A/D:+%d
+shortened	cabf9cf238b70df0	A/D: 0
+shortened	229dae16fcd4ec61	Cr:+%d
+shortened	8f90e53403316ac7	Cr:0
+shortened	6ede74c0d5b4ec88	A/D:-%d
+shortened	3c2d43f07be489b2	/C:-%d
+shortened	1e8de69896b3fa66	Set low-battery alert timing. OFF = no alert
+shortened	02041cdd6f782db9	Set charge-spot search type
+shortened	5fce75515f6874a5	Cr:-%d
+shortened	89e3307273defe2e	HDMI vol. synced to FM
+shortened	ecf800a2b027e35c	Toggle DTV vol. link to stoplight attenuation
+shortened	1b8fd1ece1176150	If [Start on engine ON]: PW lock shown at startup
+shortened	7854005452cbefc6	Map note lang
+shortened	8540ae8290c59d98	Next
+shortened	011c46d1ba0bf746	Chk win. set.
+shortened	9981954d46e7f8df	Pwr est/Veh
+shortened	55347ab778edc33b	Pwr est.
+shortened	9bbd1a6d4c78224a	RegSet
+shortened	68ecc711f43b48f7	Pwr/Veh
+shortened	a690e25406e27b9c	DrvWrn
+shortened	447105a60aa39585	T/F/S
+shortened	6ce3f93ae4b401c9	Toggle safe-drive alert
+shortened	6961c2a1aaa96d1d	RetEdt
+shortened	b13f134a7fddddf6	Edit ret. loc
+shortened	2946df046140b1b4	Unavailable (corp. model). [Next]/[Exit]
+shortened	2d83d8d63738132d	4TunFix
+shortened	8ec10bc1f61c39e8	Toggle relay search/EPG fetch while viewing. [Auto] picks best signal (recommended)
+shortened	1facf19129b73207	C/Tr
+shortened	437de9ac422e0e6a	Ply/St
+shortened	c9ad986e6f35418c	Near
+shortened	d3675c261513b599	ByRte.
+shortened	9d1168d36ed9358c	By Pref.
+shortened	3f111faca37f9cb0	select area
+shortened	b1f006f70c25129b	Addr
+shortened	49bc93685c4b3d83	Cand.:
+shortened	6a50ec22dd150b61	Adv>SetDep
+shortened	8cc17bbeedfc0e75	ByCom
+shortened	cd63d9ea27a30eef	ByMap
+shortened	4fb3524d780d6e82	PastPln
+shortened	66890f0bce64322e	Go
+shortened	2e8b14e3d890fcd6	DepDt
+shortened	64885bb74f36e8e5	<<Prev
+shortened	4c9147a097eb2d8f	Next>>
+shortened	46e15cbc320d7507	Tdy
+shortened	423fca985e83d96a	DepT
+shortened	a4588a55d69242d6	Go
+shortened	e71700dbbdea4b66	24h format e.g. 13:30
+shortened	6ae606ea5297b087	Set stay time e.g. 1:30
+shortened	50c3eebd6981e5fd	BHrs
+shortened	0a601c782b122bad	%d/%d %2d:%02d arr
+shortened	942d58bd0d7adcb1	%d/%d %2d:%02d dep
+shortened	de790904dff7ab2d	Dep
+shortened	f0472d2a27ebe0b9	%d/%d %2d:%02d dep **/** arr
+shortened	ff31627ae777dc9b	Arr.
+shortened	799a08502fc1c446	:PreOpn
+shortened	8b4d07122f47fc91	:NoBiz
+shortened	62f57a6bd3c0f8ba	:OnTime
+shortened	b42772b0d2cf71ee	%d/%d %2d:%02d arr
+shortened	03160331fff2996d	:HasPln
+shortened	3b03c68f51b59107	MapCdSrc
+shortened	a51b933ac2053b66	Lat/Lon
+shortened	a1643bec38cf0b18	KeyWd
+shortened	09b98e6cf27cc9af	JGD
+shortened	e8d3e244cbbd46d8	Ord/Part
+shortened	2e08c07734436907	VID
+shortened	f1f26d20cff1b60b	Msg received
+shortened	1ff37eb2643300be	Unco. (confirm)
+shortened	d9165d9eb0e51b86	AlwTSyn
+shortened	85b6d50fa423f1ef	On St/End lnk
+shortened	29c4777dbc4b668d	N/A
+shortened	a34099b46ab36e90	Comm RT interval
+shortened	2be772efbc62bf3a	Test msg1 ANYKEY
+shortened	af377e33a5af486d	Test msg2 1-btn OK
+shortened	62a427521685cd13	Test msg3 2-btn OK
+shortened	1c576865cf27fd02	Test msg4 cont.
+shortened	baa1ae7471ba1a8a	Test msg5 wait
+shortened	5fda5342b2d27947	Test msg 6
+shortened	d7dfee54fa2449b7	Drv reg msg
+shortened	04cb29fc666cfa6e	RteProfile failed
+shortened	6e3ff4a698329777	N BG day
+shortened	13eb5400fa707479	N BG ngt
+shortened	1d004d54675f7646	N Rd day
+shortened	375c15e38ed28b63	N Rd ngt
+shortened	262ac80e29e39de7	N Lbl day
+shortened	baf52c32196f74be	N Lbl ngt
+shortened	cbdb5fb334ad0f00	M1 BG day
+shortened	9f90efa63b305be7	M1 BG ngt
+shortened	4cc50610f09be8c3	M1 Rd day
+shortened	c0f554f8dc9e0a52	M1 Rd ngt
+shortened	6fc71634560cd321	M1 Lbl day
+shortened	c5bb5dea79274a8f	M1 Lbl ngt
+shortened	cf306481b795cbd3	C BG day
+shortened	898ee4d23f6ac367	C BG ngt
+shortened	a0bc6eae7895e838	C Lbl day
+shortened	6343f86372fa457a	C Lbl ngt
+shortened	869b313e02668755	C1 BG day
+shortened	8b9e67de8370a06e	C1 BG ngt
+shortened	47ef72f5b5ec3759	C1 Lbl day
+shortened	919eb8d240b0ecfc	C1 Lbl ngt
+shortened	7ff7484bc91bda84	SkyCt/D
+shortened	f6288a8a74990133	SkyCt/N
+shortened	54468a5143de513b	RtDay
+shortened	ee2b3ae655e8d53d	RtNgt
+shortened	1a579e9a743fd3a7	MapOv/D
+shortened	7577f1a7d6537b7f	MapOv/N
+shortened	f237e447795f9270	Wthr/D
+shortened	c065c28dc5e42908	Wthr/N
+shortened	f7872137d6bb3015	UGPk/Dy
+shortened	8e9015272610b213	UGPk/Nt
+shortened	32ff27a44b9d664f	Trf./D
+shortened	cf590edf485cb474	Trf./N
+shortened	b2040ae5ca324673	PageTop
+shortened	f1e554a0dd553c77	SDir
+shortened	8ab6d2e9e85eed11	Dn
+shortened	201463bf31e6714d	WordSr
+shortened	2fd93843870b67ed	Aa
+shortened	18c95df50c6e152e	Touch all 4 corners w/pointed object (eg swab), perpendicular. Menu=done,hold=cancel (%d/4)
+shortened	f74ccf22a6b71633	Touch all 4 corners w/pointed object (eg swab), perpendicular. Menu=done,hold=cancel
+shortened	23d065d945fac29f	Touch cross center w/ blunt object (e.g. swab). Tap Menu=back, hold=cancel (%d/16)
+gap	817130fbc3b2ada7	Sp
+gap	cc75f295321442ce	Cl
+gap	189dd60b56b40b8d	abc
+gap	8ba13c338cc2b206	Bk
+gap	8a253d3bfdfa72e9	Cmf
+gap	d5677c493efdf20a	Sun
+gap	c790de615241e7aa	Cld
+gap	14f9a613c1aa6b78	Snw
+gap	293af65ff805b31e	SunH
+gap	db1c09c040da839a	RxTm
+gap	757348dbdf215283	Ix
+gap	26d718456382d681	Tp
+gap	01345fb97421af5b	%dm keep route
+gap	baf80bdadddea5f3	%dm new route
+gap	77dffbc951f57aab	Org
+gap	e7f5e8efe19b9d69	Y
+gap	06eb5eeda7067454	Pd
+gap	8f33174fd46d6cd9	GenR
+gap	5bd719b6c7289343	No match
+gap	444ca397679b10da	Too many\nresults
+gap	a3658cab27a43953	No SA/PA
+gap	4c9b032d97af55a4	None
+gap	f4050768a03b5ba3	Road blocked.\nChange dest.
+gap	b4eb352dbfe33114	Route blocked by time restriction.\nSearch anyway?
+gap	6020dba1080b8b70	Route blocked by restriction.\nRecalc anyway?
+gap	27194febdec7e775	No road found.\nChange dest.
+gap	1a7172738764b3cf	No route road near\nstart/dest. Retry?
+gap	89b5e0d83f7d6227	No road near\ndestination.
+gap	e041d7455cde7b54	Error
+gap	b8b9b3ab9d2f4870	Delete?
+gap	ad2ae08f0954ef76	Points over %skm from route.
+gap	6d37dc4cbf3806d6	Over %skm away
+gap	f77b5e927fc24314	No date/time.\nTime/traffic ignored.
+gap	4ced0187428090cb	Route ignores time/traffic.
+gap	af90578850bac3cc	Not exact loc.\nShow nearby area. OK?
+gap	c2718ffad9449b0f	Not exact loc.\nShow area nearby. OK?
+gap	b6878e8d0eeb9bf2	Not exact loc.\nShow office location. OK?
+gap	142e6cae0ddc090b	Not exact location.\nSearch to nearby area. OK?
+gap	5fb1b1250ade5d1b	Not exact location.\nSearch to area nearby. OK?
+gap	708c7dfd26dc3926	Not exact location.\nSearch route to office. OK?
+gap	b41d8cd959f79abd	Not exact loc.\nSet point near facility?
+gap	eb113912357335f6	Not exact loc.\nSet nearby point?
+gap	c2c104bcd5ed4f83	Not exact loc.\nSet office as point?
+gap	527acb2f841a96da	Del all?
+gap	041270e668430674	Reading...
+gap	2780fa71e33e53df	Not found.\nShowing nearby places.
+gap	4f560f8325dc7c7f	Empty
+gap	52516c75684e4ea0	No data
+gap	bc577b6b6dcf79ae	Not POI. Use nearby pt?
+gap	5a6239da7e8e96a1	Not POI. Use city hall?
+gap	736f26be76ecad74	Not POI. Route nearby?
+gap	b6d62befd28ab81f	Not POI. Route to city hall?
+gap	a75236f5897e2c89	Not POI. Set nearby pt?
+gap	1312454a634482b9	>10k res.\nDone.
+gap	4127100f819f5b38	No route.\nNearby.
+gap	27ebe24a7954d307	Not POI.\nNearby.
+gap	0deb6734099afe56	Not POI.\nShown nearby.
+gap	bb4f7a6914f24a53	Not POI.\nShown: office loc.
+gap	eec4bb7634f658e5	Not POI. Route nearby?
+gap	675c8adb292cf513	Not POI. Use city hall?
+gap	4b4e5e93f3d1cc73	Nearby
+gap	a549f23ba5cf5be5	Not pinpoint.\nOffice for %s. OK?
+gap	26a35d136d6d4ec0	Not POI. City hall %s?
+gap	5fed401230af3f4d	Not POI. Route to city hall?
+gap	95f9578da3ccada3	Not pinpoint.\nUse office for %s?
+gap	7e7a1bbfafaaf087	Not POI. City hall %s?
+gap	45c8f8b945318add	Loading plan.\nMay take a few minutes. OK?
+gap	f7a3399fac791c77	Routes over 24h can't be a plan.\nPress OK to start.
+gap	efc80890ff7e7d06	Set as home?
+gap	72499e59fd55a0ca	Go home?
+gap	585294322f135632	No more plans.\nDelete unused ones.
+gap	ccd990d576a43167	No data selected.\nSet the data.
+gap	4d57785f083d8fd8	Rerouting...
+gap	d6f46b1d01fc5ad4	\u001b[sym:870<40,28>(0, -1)]Low idling time.
+gap	922c4eaf115f01fc	\u001b[sym:869<40,28>(0, -1)]Steady, smooth accel.
+gap	03a1daad47702603	\u001b[sym:868<40,28>(0, -1)]e-Start improved.
+gap	bf5d60a349b0bb41	\u001b[sym:873<40,28>(0, -1)]Watch idling time.
+gap	0efd63bae006c904	\u001b[sym:872<40,28>(0, -1)]Drive more smoothly.
+gap	0048ce2bcdd14313	\u001b[sym:871<40,28>(0, -1)]Try e-Start next.
+gap	b5a85afef110fdec	Multiple plans set.\nSelect one to run.
+gap	312aaa4b4ca6c35a	Don't operate\nwhile driving.
+gap	66f1c23b0a549479	No SA/PA
+gap	73fa3cdec9a9858b	No SA/PA
+gap	67a2e57d26b34786	Toll road nearby.\nWhich road?
+gap	792287e2e21f977b	Toll rd.\nWhich one?
+gap	d0ba3bcb6b4ae53b	Failed to read SD registration file.\nFormat card, then re-register for PC link.\nTurn on [SD registration message] first, then reinsert.
+gap	c572f54d1e6b5f41	Can't write SD.\nRelease write-protect.
+gap	2a741ad7e923e15d	Stopping nav to update.\nNav unavailable until update finishes.\n(About %d min.)
+gap	3881ee6e914f8296	New data on SD card. Update?\n(Stops recording if active.)\nShows \u001b[sym:867<54, 27>(0, 0)] during update.\nResumes if interrupted.
+gap	78ffab128af63215	New data on SD card. Update?\nShows \u001b[sym:867<54, 27>(0, 0)] during update.\nResumes if interrupted.
+gap	be8a5bb34b3ad13d	Can't read version.\nConsult dealer.
+gap	ceb505cdb4845b45	SD already updated.\nNot usable.
+gap	8709724625ccd08f	Update incomplete.\nReinsert SD to resume.
+gap	fd56c8852c160096	Restart needed to continue.\nSelect [Later] for next startup.
+gap	07942154b6e6033d	Update incomplete.\nReinsert SD card.
+gap	da7d38c07b3d5e7d	Stopped: data error.\nRe-fetch data.
+gap	9c527bef9bb89131	Stopped: data error.\nRedownload next startup.
+gap	7229c9f7f8665715	Stopped: error.\nResumes next startup.
+gap	8bd222fcaed69d90	Stopped: system error.\nConsult dealer.
+gap	4b7ce9125652b329	Incomplete.\nReinsert SD to resume.
+gap	6b1e75a66ed6b3c6	Update failed.\nRe-fetch data.
+gap	db4ea5517a30cec6	Stopped due to an error.\nConsult dealer. Device number:\n%s
+gap	0c33a0647d85b765	Update data found on server.\nDownload via network?\n(Recording stops if active.)
+gap	35ba164f3e78adfd	Update data found on server.\nDownload via network?
+gap	634e6f7136c8014c	Download in progress.\nResume download?\n(Recording stops if active.)
+gap	63f76061508bd6a4	Download in progress.\nResume download?
+gap	941965e82e55d2d1	Failed to check update online.\nContact customer support.\n(Code: N0230FF03)
+gap	31befef253ff92c1	Failed to check update online.\nContact your dealer.\n(Code: N0230FF03)
+gap	2b17eb8db2da5f27	Full update data is now available.\nWe recommend updating all data via SD card.
+gap	314fd10774238722	Server maintenance.\nTry again later.
+gap	a9b5eee801e36353	Download failed.\nResumes next startup.
+gap	ca47cbd3b9083bc3	Couldn't download update.\nContact customer support.\n(Code: N02350109)
+gap	8e984c69e9452a7e	Couldn't download update.\nContact your dealer.\n(Code: N02350109)
+gap	06532f22bdf6bcef	Load camera data.\nOK?
+gap	958426e56ceac9f4	Can't load camera data.\nRelease write-protect.
+gap	1f03ad8c6f989c47	Failed to load camera data.\nRe-fetch it.
+gap	c9aa6fac03bd972e	Load failed.\nRetries next startup.
+gap	72b6c8c08140f2c5	Saving data.\nDon't remove SD or power off.
+gap	221c9a26a5a063b9	New road created.\nUsable next search.
+gap	75c745f32e0543c7	Failed to check update online.\nContact customer support.\n(Code: N02430105)
+gap	dc580203565b6649	Failed to check update online.\nContact your dealer.\n(Code: N02430105)
+gap	694fd85ff344228c	Download failed.\nResumes next startup.\nIf it keeps failing, contact support.\n(Code: N0222FFFF)
+gap	274c5742f2f5eaaa	Download failed.\nResumes next startup.\nIf it keeps failing, consult your dealer.\n(Code: N0222FFFF)
+gap	b11d66428a4b565e	Download failed.\nResumes next startup.\nIf it keeps failing, contact support.\n(Code: N02140070)
+gap	cee0af9505ca3a64	Download failed.\nResumes next startup.\nIf it keeps failing, consult your dealer.\n(Code: N02140070)
+gap	a7382f3e3ddec3fe	Line busy.\nHang up and dial?
+gap	5c026149b28710f6	Routing...
+gap	6d57812c0e295a5a	Exit AV side view for highway mode?
+gap	9159768edc9f7d22	Exit DTV side view for highway mode?
+gap	1beac9d7f4c4cf1a	Backlight fault.\nSee dealer.
+gap	dd1a5a2e219f7e90	Exporting points.\nMay take minutes. OK?
+gap	8d618614bc0a995e	Loading points.\nMay take minutes. OK?
+gap	0d4e5f10b6d719b8	Max locations reached.\nDelete some and reload.
+gap	5dc1c66a2d9cc303	Point data on SD.\nOverwrite?
+gap	96721eddc87c7b32	No readable files.\nCheck SD card.
+gap	960848b313705730	Route info on SD.\nSearch it?
+gap	eb3fc667ec8114c9	No road found.\nChange dest.
+gap	2a49f4f36a14a5b9	Can't set during sensor learning.\nWait till done.
+gap	76e49bb6cf6bd8b5	No resp
+gap	2cf2c8ea5f350984	Air gesture error.\nContact dealer or Pioneer.
+gap	b33de68ee8f6446a	Air gesture error.\nConsult dealer.
+gap	9d9d0e499123bd39	Can't connect.\nTry again later.
+gap	a1320957d2fcf806	Off route.\nCan't check traffic.
+gap	d7a80d854862cec8	SD card for MSV is full.\nNeed 30MB+ free space.\nClear some data on the card.
+gap	e7b8b517e623e495	Erase data? OK?\n(Rankings may change.)
+gap	e90dbc5d246400dc	Erase data?\n(Dest. ranking may change.)
+gap	0724f21612af0ea4	Strong light on sensor.\nGesture disabled now.
+gap	ed6b10b806f97b58	Can't apply edits.\nRelease write-protect.
+gap	475499197ef12b6f	SD card for MSV is full.\nCan't apply song edits.\nClear data to free 30MB+.
+gap	a132b5fd39941fbb	Can't update MSV data.\nMSV/MyMix unavailable.\nRelease write-protect.
+gap	2d7db218b5da99dc	Battery low.\nSearch chargers nearby?
+gap	f554c156423c8bf8	Battery not set.\nNo range area shown.
+gap	0f896754badf891d	Out of range.\nNo area shown.
+gap	2f2b7ae3903b2a83	Assumes full charge.\nActual range may vary.
+gap	f2b43a39f9fac848	New HUD software found.\nStart update? OK?
+gap	12df5a48b2d3c6cf	Alert received.\nTo DTV?
+gap	1cfb5e1054bf0e22	Resume HUD transfer? OK?
+gap	932d919bdb2a2bef	Pick a song from [List].
+gap	14670f7a815e1331	Factory reset memory.\nAll data/settings erased. OK?
+gap	1c4d3192413c1163	Password check off.\nPassword also resets. OK?
+gap	a48834dd672d9a62	Restart required. OK?
+gap	5f12538e202e98a8	Restart to change language?
+gap	bf341bb503396c1e	Changing image...\nWait.
+gap	75ab165190c51703	Image changed.\nNext boot.
+gap	530b240bbbb4714b	Save point as %s? OK?
+gap	af20bbd46e99023a	Overwrite point as %s? OK?
+gap	54fd35ce48af0c81	Reg failed.\nCheck ID/pass.
+gap	a2b9b0ef28e92a07	Prep. voice input...
+gap	f19a589d9e13f106	Loc:\n%s\n%s
+gap	82c0a189178adcee	Telematics Setup\n\nRequires company ID, vehicle ID, password to begin.
+gap	3b74319e2418d491	Already set up.\nRedo?
+gap	24542c73dfa9885d	Erases courses, image, help info,\ncustom menu, telematics setup. OK?
+gap	5b28c1a4a9da0e88	Resetting business data.\nDon't use nav until done.\nSystem restarts when ready.\nDon't power off.
+gap	d81a30e4fb17681a	Restart needed to apply. OK?
+gap	6b1ac5dd29a5d062	Loading settings...
+gap	ff56e22bb7b99c33	Settings applied OK.
+gap	9a6ab9b28c84a38a	Apply failed.\nCheck it.
+gap	bb9a5fd5d2bd60bb	Basic setup sets EQ, fader/balance together.\nDetailed edits clear basic setup.
+gap	a61001d4bd3b7803	Incomplete parameters may break\nsome features. Continue?
+gap	8a9f97c468b3f81e	SD log is ON.\nInsert an SD card.
+gap	ccf4b095ec5b516d	ID %s:\nNo name; ID not registered.
+gap	2af26aab6e561635	ID %s:\nComm error, no name.
+gap	75f1eb8cb44fb18d	ID %s:\nName unavailable.
+gap	c653d3f4a9b1b154	Ignored time limits.\nFollow road signs.
+gap	00fd1a59941e96fd	List full; some data hidden.
+gap	7c8bd59080cef0eb	\u001b[sym:874<40,28>(0, -1)]e-Brake improved.
+gap	875e3ee226e56a14	e-Brake improved.\nSmoother next time.
+gap	718fa82a890f28b7	Low idling time.\nTry e-Start next.
+gap	99548c3f1ece3c96	Smooth accel work.\nTry e-Brake next time.
+gap	c7d17b8187f746a5	e-Start improved.\nTry e-Brake.
+gap	607dbc1aab58a194	\u001b[sym:875<40,28>(0, -1)]Try e-Brake next.
+gap	168b983d76f2b2ae	Wrong map code.\nFix it.
+gap	ac7a48416b0eeed7	No match.\nFix MAPCODE.
+gap	6258751a7c352e7d	Restart to change setting?
+gap	6b2b5dc3145a71d0	Restart needed for batch reset?
+gap	a6d22b5924e0350f	Incomplete parameters may break\nsome features.
+gap	5ba24c93e7aa7816	Changing settings.\nDon't use nav until done.\nSystem restarts when ready.\nDon't power off.
+gap	2c1143a6bae96bf5	Bluetooth PAN connection failed.
+gap	8938e758e3955ebd	Resets & restarts. OK?
+gap	82a2111474c0e141	New data on SD. Update?\n\nExpires: %d/%02d/%02d\nUpdates left: %d
+gap	f8d17c7406f11f6a	This SD can't update.\nContact sales.
+gap	744db8f994ec119b	Steering remote error.\nCheck wiring, retry.
+gap	472acb3bb8cb5c8e	Connection changed.\nData reset.\nSelect a function.
+gap	aeb5b25e8c8f1342	Send failed.\nTry again later.
+gap	af07770b8a8dd60f	ETC2.0 error 01\nCard insert fault.
+gap	be94153ed47a6162	ETC2.0 error 03\nCard type not recognized.\nCheck and reinsert card.
+gap	c68237cda6b21ecf	ETC2.0 error 04\nUnit malfunction.
+gap	b5e7a312980deedf	ETC2.0 error 05\nCard type not recognized.\nCheck and reinsert card.
+gap	1b9baf46fca42b7c	ETC2.0 error 06\nUnit not set up.
+gap	b5980607e804bce1	ETC2.0 error 06\nToll data error.\nFollow staff instructions.
+gap	2d2a67b657e07bfe	ETC2.0 error 07\nToll data error.\nFollow staff instructions.
+gap	4818fe9ee24e8956	Lost comm with ETC2.0 unit.\nCheck the unit.
+gap	ab06b38e4e4963f8	Card not ETC.\nETC unavailable.
+gap	f6edd2b88bb3f3fd	New data on SD. Update?\n\nExpires: ----/--/--\nUpdates left: %d
+gap	a17ea163f4fcdc87	Update complete.\n\nExp: ----/--/--\nLeft: %d
+gap	c5c1656782933e2e	Set as return site?\nOK?
+gap	717b04237d81d952	Overwrite as return site?\nOK?
+gap	e632c0b43d4fefa0	ETC2.0 error 02\nCan't read card data.
+gap	3dae21a0f5c7cd94	Trip data storage is full.\nCan't save more.\nCheck connection and upload trip data.
+gap	8c0a18b6a65e18e7	Setup complete.\nRemove SD card.\nRestarting.
+gap	b05a9a48763880c9	No voice search during calls.\nEnd call and retry.
+gap	9f73466176b4914f	Can't view channel.\nMove, reselect.\nCode: EC22
+gap	06ba0156787a7e87	Can't view here.\nContact station.\nCode: EC23
+gap	2a0169f09437ef2c	Use [Eject] in info menu before removing SD.\nSkipping may damage it.
+gap	107614b0abb8a9d2	Vibration detected (ACC-OFF). Check it?\n(When parked safely.)
+gap	9d3d80f941f6bff4	Drive recorder error received.\nSee its manual.\n(Error: %s)
+gap	31312e5998a5ee19	Protected storage low.\nReplace microSD or delete files.
+gap	f63677c0b558c147	Changes SD audio settings.\nOverwrites time alignment; EQ set to CUSTOM2.\nAttenuator/level settings unchanged. OK?
+gap	73274865052fe31f	No audio data to load.
+gap	c00664f09285ef0f	Audio load stopped.
+gap	4fb17cc2836352fe	Resets to basic setup. OK?
+gap	e280ae8fe3ce9e54	ETC error 11\nCan't write to card.
+gap	bb704a0ddfdf0025	ETC2.0 error 11\nCan't write to card.
+gap	5cbe34a7a010e018	Route may be blocked.\nPark safely, check it, and consider a new destination.
+gap	5d72b7480ceacdc4	Route may be blocked.\nCheck it, consider new dest.
+gap	f599f0a3315b7ab4	Can't get info.\nNo album.
+gap	b5935703b12b4dad	Set to: Powerful.
+gap	013a19be4ceabba5	Set to: Clear Voice.
+gap	2f6f0c62d7f2223d	Set to: Front Seats.
+gap	b9038d677ecdf6b7	Set to: Rear Seats.
+gap	6bfd321edcd3cbbe	Set to: Flat (Default).
+gap	d3d22de21430d16e	Saves audio settings to SD card.\nSaves time alignment and EQ (CUSTOM2).\nAttenuator/level settings are not saved.\n*Overwrites existing SD data. OK?
+gap	a64d50a968971c9b	Set steering remote.
+gap	e10c83b96e2ad6dd	Log
+gap	1a88a66e0c41a9ab	Dir
+gap	50ffaa7d793237e4	Tp
+gap	942ca225402ddc52	NoTr
+gap	09845427bbee7612	Rule
+gap	fe5e957156aed31d	Gde
+gap	13b2446bc4b37bc0	Near
+gap	07a5db459e0dd1d6	Fork
+gap	9308f133c468214c	Nxt
+gap	fd676128de45e5ee	Prv
+gap	ef4e741d9c0a011d	Nav
+gap	69936519697a5fac	Eco/
+gap	341e9843c8b91afe	Dir
+gap	299879ea558d9e2a	Fac
+gap	cfa8b9accc8c2ce0	Loc
+gap	6e38faebb70150ed	+
+gap	3e0ecabfa10bc44a	TrTm
+gap	26c84b8f8726210e	RegD
+gap	6bad096813922e3a	RgDt
+gap	6e2049facc3a27ec	CsEv
+gap	904c1ac8143c1f6a	CsDt
+gap	5e0dc9562721f1f4	RteS
+gap	de05d055b18d378e	AddWp
+gap	9bcb3ab51651b9ae	Res
+gap	04145e548915812e	Nm
+gap	5be141cef1e17ba6	Tp
+gap	824ecb5266745d15	Res
+gap	caf0fb28a94c4176	Hist
+gap	c5f437439427ec7c	DestS
+gap	deedcc8b263872f4	DestRank
+gap	2519b13048a7f702	ETA
+gap	71f80d87f35a86af	Normal road
+gap	312368489824579e	Manual event recording
+gap	1b48914c36f37805	Switch mode
+gap	3ea9543290ac464a	Toll/Gen rd
+gap	55d778c9f03400fb	None
+gap	611b3c3daa975f23	Gen rd\nroute
+gap	e404621de8688ffc	Cur\nroute
+gap	e8064ec858fe77e3	Toll/border
+gap	ceda7917dba2dd26	RRX
+gap	d87d1d2d28107e9c	DyFx
+gap	041977f5db735769	Traffic, wthr
+gap	83dd504c981c6cd9	Side map setting on urban highway.
+gap	d29f97b8a7b8f395	Auto Highway Mode on toll road?
+gap	b31cd8e4973f3d19	Show City Map below 100m scale\nin its coverage area?
+gap	d6ad82313bdeceaf	Show 3D buildings\non City Map (Sky View, etc.)?
+gap	2e9d61b1d9883fe9	Show boundary leaving\nCity Map area?
+gap	7c0014b242f1ba7a	Route search criteria\n(also for Home).
+gap	c203056174529dff	Toll road use for routes\n(also Home search).
+gap	2ef1a5a134f52c87	Ferry route use for routes\n(also Home search).
+gap	b6c0fb8dc89ef1a2	Consider time limits?
+gap	5205619dd039da77	Consider Smart IC\nin route search?
+gap	35123b0d10f133b0	Search new routes?\n[All]=traffic+reroute history.
+gap	23276881f2248fba	Route used if Route Advisor times out\nor is force-closed.
+gap	64b9e553c45d7f9d	Reference speed for toll road ETA\nand Highway Mode transit time.
+gap	6e12df71b83f2c8d	Guide map near\nintersections (gen. roads).
+gap	9c031e81169c1c3d	Show direction signs\nat intersections?
+gap	d9cef7b9ed35c5a2	Show ETC lane signs\nat recorded toll booths?
+gap	e25cf6d8a53bb0cd	Toll fare guidance.\nIf ETC/ETC2.0 unit already says it,\nturn OFF to avoid duplicates.
+gap	d35e134402e9a7b8	Auto-zoom map detail\nbased on distance to next guide point?
+gap	53d9ffc6720f2baa	Driver's View angle.\n[ON]=low-to-high near points.\n[OFF]=stays low.
+gap	f93df54ca5a5d20e	Use lights as voice guide landmarks?\n(Still works w/o lights.)
+gap	9fb9d0eb551a4cb7	Simple voice guidance\n(dist/direction only)?
+gap	9d531d0f25338ce3	Auto-start Silent Guide?
+gap	3083080b53bf478b	Voice-guide toll hazards?
+gap	1f8e700ce5cbdc02	Announce straight-to-turn\nlane changes ahead?
+gap	f947401234c5d659	Prompt lights-on at dusk?\n(Skip if already on.)
+gap	c0d33a44c44830d6	Notify eco score\non arrival?
+gap	e7b8825035ce4c7a	Save auto-detected\nparking entrances?
+gap	e6be16b1be065f32	Auto voice-guide\nahead traffic?
+gap	b7c6a88903d8a878	Correct for mileage display differences.\nAdjust road/highway parameters to match total economy.
+gap	deb85503a157a6cc	Locked w/ route set\nor on toll road.
+gap	7dbb8974a516983c	Auto Smart Loop fetch\non phone/module connect?
+gap	684f9147e52ebffb	Auto Smart Loop fetch\non module connect?
+gap	f81f038d981233ae	[Continuous]: auto-refetches VICS/Smart Loop traffic.\n[Interval]: refetch frequency, differs with/without route\n(parens = no route). BT Audio may pause.
+gap	9a2d4ce355244721	[Continuous]: auto-refetches VICS/Smart Loop traffic.\n[Interval]: frequency differs with/without route\n(parens = without route).
+gap	a2a3a162c812d44c	Sets how probe data is saved to SD card.\n[Auto(1km)]/[Auto(500m)] auto-saves probe data\nwithin 1km/500m of home.\n[Manual] saves it via [Save Probe Info]\nin the info menu.
+gap	e41ea39239e44ca1	ETC/2.0 Install
+gap	c0e92477769d8a18	To exit, touch [Exit Easy Setup].\nChange settings anytime in menu.
+gap	320d7a7b30521bda	Sndh
+gap	6e13ba2f6b127e89	Int
+gap	03a971d8f50e4e03	Manual(%03d-%04d)
+gap	63c7c1d677f9a35e	Channels shown in program guide:\nMain = key services, All = everything.
+gap	8d7dbe426e75eca6	[Reception Priority]: 4 tuners for broadcast.\n[Guide/Search Priority]: 2+2 tuners.
+gap	73b5d7e367263da1	Touch each corner with a blunt tool.\nPress Menu when done, hold to cancel.
+gap	8a1bd50eb97b1e28	Value capture failed.\nSee manual.
+gap	b5e9f8a1aff09380	Hold Menu to exit.\nPress briefly for detail.
+gap	d9aa41a728e84de0	Calibrating...\nWait.
+gap	bfda397f0832d796	Touch cross center with a blunt tool.\nBrief Menu press = back a step; hold = cancel.
+gap	f1dcfccb8071365a	Touch center to finish.\nBrief Menu = back; hold = cancel.
+gap	6c75231d83a7b587	[Edit]: set entry point.\n[Delete]: remove it.
+gap	cb303e19ca285aab	Some discs may not work right.\nTurn OFF to play if so.
+gap	88a3c869740eb7cd	Clr Dst Rk
+gap	d04b5afbc2d4ac99	Go-Out Launcher widens the map; keys appear\nwhen your hand nears. Check Window shows\nquick info when ON.
+gap	43ad17df57c8d652	Corrects power estimate for climate control.\n[Auto]=automatic, [Manual]=via parameter screen,\n[OFF]=none.
+gap	891f7e40c004a15f	Power consumption unit.\nWh/km=charge per km, km/kWh=range per kWh.
+gap	06051d5fb456c3ba	A/C: + heating, - cooling.\nA/D: adjust for driving.\nCruise: adjust for toll rd.
+gap	1e8de69896b3fa66	Set low-battery warning timing.\nOFF disables it.
+gap	39e62ab42969df95	/Nm
+gap	0651d9ac20cb06a3	By Dest Rank
+gap	ecf800a2b027e35c	Link DTV attenuation\nto traffic-light stops?
+gap	1dcf09721a0974bb	Bass
+gap	b43af9fd599a667a	Frnt
+gap	46c3aa06613120ff	ETC2.0 Uplink
+gap	1b8fd1ece1176150	With 'On Engine ON', lock shows\nevery startup.
+gap	2946df046140b1b4	N/A on corp. models.\nTouch [Next]/[Exit].
+gap	8ec10bc1f61c39e8	Search relays/guide while viewing?\n[Auto] auto-switches & updates.\nRecommended.
+gap	9ccb61f632a55ab2	[Learn]: assign functions to steering keys.\n[Maker]: use preset functions.
+gap	5de109d0826bc035	Show stop-sign markers on map?\n[ON+sound] adds a tone.
+gap	a5229436872aac33	Flood pts
+gap	20689ddd893cec3b	Show flood markers on map?
+gap	9380a7502544568e	Zone 30
+gap	596d6fdcf5f103ad	Show Zone 30\non the map?
+gap	e01f05d59f034e9f	Type
+gap	e56ce808452c94cc	Near
+gap	8f2267c2b2a04167	ByRte
+gap	c8dac92329977374	ByPref
+gap	ac139a57d27ec2bc	Dist
+gap	0779852ac10795dc	RteD
+gap	913081942ae6b175	Trip
+gap	cec5dad0fa8729e1	Found:
+gap	ce0d596fa693d1eb	Hist
+gap	9ecf8af56802b033	Date
+gap	e4859df57788b85f	Name
+gap	3573db293bf59254	Wkdy/Hol
+gap	ca530523c509d20d	Mo.
+gap	08b7057c74494e21	Phone #
+gap	2690c9f0082984db	Reg
+gap	66181dae7c6be2af	Ar
+gap	a16b5c5c8ae98711	A-Z
+gap	df59c1966d5ac85d	Abc
+gap	8509c17d784e69d7	ByDst
+gap	f816a17d4c942111	ByA-Z
+gap	72a089e47c34d551	...
+gap	deabcd935e1f9f88	20k+
+gap	4c2a43a65da752ae	30k+
+gap	78ae4d1fa972962e	40k+
+gap	2654d5fa48896c4c	50k+
+gap	e12aa59251974d93	60k+
+gap	a2d774a991d26708	Rcnt\nterm
+gap	51ad5719e6e8dbcb	Enter MAP
+gap	4d08e96e2c02d8ff	Deg
+gap	fb56a04ee38d79fb	Geo
+gap	390f30b679868612	Rand
+gap	1e5e8e22deaacb30	Dyn
+gap	18c95df50c6e152e	Touch each corner with a blunt tool.\nPress Menu when done, hold to cancel. (%d/4)
+gap	f74ccf22a6b71633	Touch each corner with a blunt tool.\nPress Menu when done, hold to cancel.
+gap	23d065d945fac29f	Touch cross center with a blunt tool.\nBrief Menu = back a step; hold = cancel. (%d/16)

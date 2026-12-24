@@ -1,0 +1,18 @@
+# Pioneer's files, other people's projects and build results are never published from here
+/factory/
+/third_party/
+/build/
+NAVIVUP/
+*.PRG
+*.VER
+*.iarc
+*.KEY
+*.FLG
+*.nb0
+*.dat
+*.DAT
+*.ttc
+*.ttf
+*.mbf
+*.LG2
+__pycache__/

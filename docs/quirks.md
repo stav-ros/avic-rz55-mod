@@ -71,6 +71,14 @@ is a simple way to hide an element.
 Pictures whose name ends in `__8x1` are stretched sideways: 8 columns stay fixed on each side and the middle is
 repeated. Any detail in the middle becomes a smear, so shading there must be horizontal.
 
+The progress bar follows another rule. The program sets its width, from 0 to 403 pixels. A filling picture **wider** than that is
+scaled as a whole, so its colours always span the played part. A narrower one is cut into three pieces instead.
+
+## Animated pictures
+
+The unit plays looping GIFs, for example its "busy" sign. An extra one can be added to a layout. It runs all the time, so our cassette
+reels also turn while the music is paused.
+
 ## Texts use the unit's fonts
 
 Fonts exist in fixed sizes (`P_FONT_22x26`, `P_FONT_28x32` ...). `P_FONT_32x40` is in the unit's font table although no factory
@@ -79,7 +87,7 @@ screen uses it. It works, and is now the large radio frequency.
 ## Buttons take their touch area with them
 
 The touch area is part of each button's template, so it moves and grows with the button.
-The owner reported the rearranged screen working; the edges of each button were not tested one by one.
+The owner reported the rearranged screens working; the edges of each button were not tested one by one.
 
 ## Misleading names
 

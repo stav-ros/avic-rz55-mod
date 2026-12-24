@@ -6,6 +6,7 @@ from PIL import Image
 import paths
 from iarc import Archive
 
+REELS = "om/P08_Agif/P08_A_OM_0006.gif"  # the only animation, and the only picture with another size
 F, N = Archive(paths.IARC), Archive(paths.ARTWORK)
 assert F.name == N.name and F.h[:10] == N.h[:10], "header or names differ"
 assert F.raw[44:F.h[5]] == N.raw[44:N.h[5]], "index differs"
@@ -19,6 +20,12 @@ for i, (a, b) in enumerate(zip(F.rec, N.rec)):
         continue
     changed += 1
     p, q = Image.open(io.BytesIO(x)), Image.open(io.BytesIO(y))
+    if F.name[i] == REELS:
+        assert q.size == (100, 34) and q.n_frames == 4 and q.info["duration"] == 200 and q.info["loop"] == 0
+        for k in range(4):
+            q.seek(k)
+            q.load()
+        continue
     q.load()
     assert p.size == q.size and p.format == q.format, F.name[i]
     if x[:2] == b"BM":

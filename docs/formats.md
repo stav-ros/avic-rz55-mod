@@ -14,7 +14,7 @@ A 0x200-byte header followed by a Windows CE ROM image (`ECEC` at 0x40 of the im
 | 0x1FC | sum of the header words before it |
 
 There are 71 data files in the ROM image. Large ones are compressed with LZX in independent 4 KB blocks, so only
-changed blocks have to be compressed again. A new file must fit into its old place. `layoutCreators.dat` became 687 bytes too
+changed blocks have to be compressed again. A new file must fit into its old place. `layoutCreators.dat` became 1,559 bytes too
 large, but the text database in front of it had shrunk, so it now starts a little earlier.
 
 ## PS140PLT.VER and PS140APL.VER: manifests
@@ -44,6 +44,10 @@ There are 5,669 records: BMP with 8, 16, 24 or 32 bits, and GIF.
 - 32-bit BMP files use the fourth byte as transparency, which most programs ignore.
 - Data is aligned to 4 bytes. There is no checksum inside the archive.
 - New pictures keep the size, format and bit depth of the old ones. GIFs are written without interlacing.
+- One exception works on the unit: an animated GIF was replaced by a smaller one (285 x 92 to 100 x 34).
+
+Layouts and programs name a picture either by its **name** or by a **number**. The table for the numbers is in `initDB.dat` at
+`0x7378 + 12 * number`: three offsets of names, for three display variants. To find out whether a picture is free, search for both.
 
 ## layoutCreators.dat: screen layouts
 
@@ -56,7 +60,8 @@ There are 5,669 records: BMP with 8, 16, 24 or 32 bits, and GIF.
 - A name number is a position in the text pool, counted in steps of 4 bytes.
 - A control starts with its property count, class and name number, followed by four signed 16-bit numbers: **y, x, height, width**.
   They are relative to the parent.
-- Classes: 0x64 template used here, 0x68 container, 0x69 stretchable panel, 0x6A touch area, 0x3F2 picture, 0x3FC text.
+- Classes: 0x64 template used here, 0x68 container, 0x69 stretchable panel, 0x6A touch area, 0x3F2 picture, 0x3FC text, 0x424 animated GIF.
+- The top bit of the property count means "visible at the start". The program can show such hidden controls later.
 - Controls listed first are drawn on top.
 - Layouts are found by name and nothing is checksummed, so new ones can be appended to the end of the file.
 

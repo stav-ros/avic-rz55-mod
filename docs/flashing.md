@@ -19,7 +19,8 @@ that makes the unit refuse its program.
 1. TestMode > Program forced write > **Platform Write** > SD.
 2. Wait for 100 %. Take the card out and switch the power off completely, then on.
 3. Check: the menus are English, the clock is right, FM shows the real frequencies, and every radio button reacts.
-   The radio background still looks wrong, because the new pictures are missing.
+   On the Bluetooth music screen, try every button too. The backgrounds of both screens, the cassette reels and the colour of the
+   progress bar still look wrong, because the new pictures are missing.
 
 If something is wrong, stop here. Put the factory files on the card and run Platform Write again.
 

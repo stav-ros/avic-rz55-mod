@@ -8,7 +8,8 @@
 2. The first attempt to flash new pictures broke the unit: it started, but showed 「プログラムがありません」 ("there is no program").
 3. We spent most of a day on wrong explanations. Two small causes were behind it: **missing files on our card** and a
    **wrong volume number**.
-4. After that, the pictures, the radio frequencies, the clock and the new layout all worked on their first complete flash.
+4. After that, the pictures, the radio frequencies, the clock and the new layout all worked on their first complete flash. So did
+   the Bluetooth screen, which came later.
 
 ## What worked
 
@@ -18,7 +19,8 @@
 | FM frequencies +16 MHz | change 14 instructions in `HMIManager.exe`, display only | on the unit |
 | Local time | rewrite part of one function in `NPCommonLib.dll` | simulated for several years, winter time seen on the unit |
 | New pictures | replace records in `image.iarc`, same sizes and formats | on the unit |
-| Moved buttons, new radio screen | edit `layoutCreators.dat` and append three new templates | on the unit |
+| Moved buttons, new radio and Bluetooth screens | edit `layoutCreators.dat` and append eight new templates | on the unit |
+| Turning cassette reels, coloured progress bar | an animated GIF as an extra control; a new picture for the filling | on the unit |
 | Recovery | TestMode, the untouched second program copy, factory files on the SD card | needed and used |
 
 Habits that paid off:
@@ -89,7 +91,17 @@ caused anything, but they made the failure harder to understand.
 
 *Lesson: a card for flashing holds the firmware and nothing else.*
 
-### 6. Smaller ones
+### 6. An "unused" picture that was used
+
+The first version in this repository put the radio background into `P24_MN_0003`, because no screen layout names that picture. But the
+program chooses it by itself: it is the forest behind the **Eco drive status** screen. The factory picture is
+restored now. The two backgrounds use start-up logos of other car models (`P16_MN_0061` and `P16_MN_0057`) instead.
+
+Two replacements we considered first were not free either: they were variants of other pictures, reachable only by number.
+
+*Lesson: "no layout names it" is not "nobody uses it". Search the programs too, and for the picture's number as well as its name.*
+
+### 7. Smaller ones
 
 - Pasting over an existing file in the unit's File Maintenance fails. Delete the old file, then paste.
 - We first said that buttons cannot be moved. They can: positions are plain numbers in `layoutCreators.dat`.

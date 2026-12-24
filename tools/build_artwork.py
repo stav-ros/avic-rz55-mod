@@ -1,4 +1,4 @@
-"""Step 5: replace pictures in image.iarc with icons, buttons and a radio screen drawn as pixel art on a 2-pixel grid.
+"""Step 5: replace pictures in image.iarc with icons, buttons and radio and Bluetooth screens drawn as pixel art on a 2-pixel grid.
 
 Every replacement keeps the original's name, format, pixel size and bit depth. Several icons take their outline from
 Pioneer's own flat icons, which are read from your copy of the archive while this runs; none are stored here.
@@ -23,6 +23,7 @@ A = Archive(paths.IARC)
 ID = {name: i for i, name in enumerate(A.name)}
 new = {}      # record index -> RGBA image
 kind = {}     # record index -> category, for the report
+ready = {}    # record index -> finished file, for the one animation
 
 
 def find(group, code):
@@ -609,20 +610,32 @@ a[1, 2:-2, :3] = [int(v * 0.6) for v in INK]; a[-2, 2:-2, :3] = [v + 26 for v in
 new[i], kind[i] = Image.fromarray(a, "RGBA"), "surface"
 
 
-def radio_backdrop():
-    """The radio preset screen's own background, drawn on a 2-pixel grid (coordinates below are screen pixels / 2)."""
-    i = ID["mn/P24_bmp/P24_MN_0003.bmp"]
+def tone(v, k=1.0, add=0):
+    return tuple(int(min(255, x * k + add)) for x in v) + (255,)
+
+
+def panel(d, x0, y0, x1, y1, fill, lip=2):
+    """Card with stepped corners, light upper and dark lower edge. Coordinates are screen pixels / 2, ends included."""
+    c = tone
+    d.rectangle((x0 + 2, y0, x1 - 2, y1), fill=c(INK)); d.rectangle((x0, y0 + 2, x1, y1 - 2), fill=c(INK)); d.rectangle((x0 + 1, y0 + 1, x1 - 1, y1 - 1), fill=c(INK))
+    d.rectangle((x0 + 1, y0 + 2, x1 - 1, y1 - 2), fill=c(fill)); d.rectangle((x0 + 2, y0 + 1, x1 - 2, y1 - 1), fill=c(fill))
+    d.rectangle((x0 + 2, y1 - lip, x1 - 2, y1 - 1), fill=c(fill, 0.70)); d.point(((x0 + 1, y1 - 2), (x1 - 1, y1 - 2)), fill=c(fill, 0.70))
+    d.line((x0 + 2, y0 + 1, x1 - 2, y0 + 1), fill=c(fill, 1, 30)); d.line((x0 + 1, y0 + 2, x0 + 1, y1 - 3), fill=c(fill, 1, 14))
+
+
+def backdrop(name, paint):
+    """A whole screen: page background, header bars, then paint(draw) on a 416 x 242 grid of 2-pixel dots."""
+    i = ID[name]
     page = Image.fromarray(ground(i), "RGBA")
     page.paste(new[ID["av/P16_bmp/P16_AV_0001.bmp"]], (0, 0))
     art = Image.new("RGBA", (416, 242))
-    d = ImageDraw.Draw(art)
-    c = lambda v, k=1.0, add=0: tuple(int(min(255, x * k + add)) for x in v) + (255,)
+    paint(ImageDraw.Draw(art))
+    page.alpha_composite(art.resize((832, 484), Image.NEAREST).crop((0, 0, 832, 483)))
+    new[i], kind[i] = page, "surface"
 
-    def card(x0, y0, x1, y1, fill, lip=2):
-        d.rectangle((x0 + 2, y0, x1 - 2, y1), fill=c(INK)); d.rectangle((x0, y0 + 2, x1, y1 - 2), fill=c(INK)); d.rectangle((x0 + 1, y0 + 1, x1 - 1, y1 - 1), fill=c(INK))
-        d.rectangle((x0 + 1, y0 + 2, x1 - 1, y1 - 2), fill=c(fill)); d.rectangle((x0 + 2, y0 + 1, x1 - 2, y1 - 1), fill=c(fill))
-        d.rectangle((x0 + 2, y1 - lip, x1 - 2, y1 - 1), fill=c(fill, 0.70)); d.point(((x0 + 1, y1 - 2), (x1 - 1, y1 - 2)), fill=c(fill, 0.70))
-        d.line((x0 + 2, y0 + 1, x1 - 2, y0 + 1), fill=c(fill, 1, 30)); d.line((x0 + 1, y0 + 2, x0 + 1, y1 - 3), fill=c(fill, 1, 14))
+
+def radio_screen(d):
+    c, card = tone, lambda *place: panel(d, *place)
     card(12, 49, 263, 117, CARD, 3)
     card(20, 66, 51, 99, HEADER, 1)                                        # tile behind the preset number
     d.rectangle((21, 98, 50, 98), fill=c(AMBER)); d.rectangle((21, 97, 50, 97), fill=c(AMBER, 0.72))
@@ -639,11 +652,110 @@ def radio_backdrop():
     for y in (122, 160):
         for x in (12, 98, 184):
             card(x, y, x + 79, y + 34, CARD)
-    page.alpha_composite(art.resize((832, 484), Image.NEAREST).crop((0, 0, 832, 483)))
-    new[i], kind[i] = page, "surface"
 
 
-radio_backdrop()
+SHELL, PAPER, VIOLET, PLUM, PINK = (222, 226, 232), (250, 240, 218), (112, 84, 176), (176, 84, 166), (214, 92, 140)
+SUNSET = [VIOLET, PLUM, PINK, CORAL, (234, 146, 90), AMBER, (248, 212, 116), (252, 232, 160)]
+GAUGE, TRACK = (118, 190, 226), (24, 26, 48)
+
+
+def cassette(d, x, y, turn=0):
+    """Cassette, 84 x 56 dots; turn moves the reels on by 30 degrees per step (after four steps they look the same)."""
+    c = tone
+    d.rectangle((x + 2, y, x + 81, y + 55), fill=c(INK)); d.rectangle((x, y + 2, x + 83, y + 53), fill=c(INK))
+    d.rectangle((x + 2, y + 2, x + 81, y + 53), fill=c(SHELL)); d.rectangle((x + 2, y + 50, x + 81, y + 53), fill=c(SHELL, 0.72)); d.rectangle((x + 2, y + 2, x + 81, y + 3), fill=c((255, 255, 255)))
+    d.rectangle((x + 7, y + 6, x + 76, y + 40), fill=c(INK)); d.rectangle((x + 8, y + 7, x + 75, y + 39), fill=c(PAPER))
+    d.rectangle((x + 12, y + 11, x + 56, y + 12), fill=c((120, 124, 132))); d.rectangle((x + 64, y + 10, x + 71, y + 13), fill=c(CORAL))
+    for k, stripe in enumerate((CORAL, AMBER, GREEN, BLUE)):
+        d.rectangle((x + 8, y + 17 + 5 * k, x + 75, y + 21 + 5 * k), fill=c(stripe))
+    d.rectangle((x + 17, y + 18, x + 66, y + 34), fill=c(INK)); d.rectangle((x + 18, y + 19, x + 65, y + 33), fill=c(CARD))
+    d.rectangle((x + 33, y + 21, x + 50, y + 31), fill=c(INK)); d.rectangle((x + 34, y + 22, x + 41, y + 30), fill=c((92, 66, 48)))
+    for cx in (x + 25, x + 58):
+        cy = y + 26
+        d.ellipse((cx - 6, cy - 6, cx + 6, cy + 6), fill=c(SHELL)); d.ellipse((cx - 3, cy - 3, cx + 3, cy + 3), fill=c(INK))
+        for k in range(3):
+            angle = np.radians(120 * k + 30 * turn)
+            dx, dy = round(4.6 * np.cos(angle)), round(4.6 * np.sin(angle))
+            d.point([(cx + dx, cy + dy), (cx + dx + (dx < 0) - (dx > 0), cy + dy)], fill=c(INK))
+    d.polygon([(x + 18, y + 53), (x + 23, y + 43), (x + 60, y + 43), (x + 65, y + 53)], fill=c(SHELL, 0.84)); d.line((x + 23, y + 43, x + 60, y + 43), fill=c(INK))
+    for hole in (28, 38, 46, 56):
+        d.rectangle((x + hole - 1, y + 47, x + hole, y + 48), fill=c(INK))
+
+
+def gauge(d):
+    """Frame of the progress bar, as in old role-playing games: screen pixels x 244..661, y 228..257."""
+    c, (x0, y0, x1, y1) = tone, (122, 114, 330, 128)
+    for k, colour in enumerate((INK, GAUGE, GAUGE, INK)):
+        for y in range(y0 + k, y1 - k + 1):
+            n = max(0, 3 - min(y - y0 - k, y1 - k - y))
+            d.line((x0 + k + n, y, x1 - k - n, y), fill=c(colour))
+    d.rectangle((x0 + 3, y0 + 4, x1 - 3, y1 - 4), fill=c(TRACK))
+    d.line((x0 + 5, y0 + 1, x1 - 5, y0 + 1), fill=c(GAUGE, 1, 50)); d.line((x0 + 5, y1 - 1, x1 - 5, y1 - 1), fill=c(GAUGE, 0.62)); d.line((x0 + 6, y1 - 2, x1 - 6, y1 - 2), fill=c(GAUGE, 0.8))
+    for k in range(1, 10):
+        x = 125 + round(k * 20.15)
+        d.line((x, y0 + 6, x, y1 - 6), fill=c(TRACK, 1, 22))
+    for x in (x0 + 26, x0 + 104, x1 - 26):
+        d.rectangle((x - 3, y0, x + 3, y0 + 3), fill=c(INK)); d.rectangle((x - 2, y0 + 1, x + 2, y0 + 2), fill=c(GAUGE, 1, 30))
+        d.rectangle((x - 3, y1 - 3, x + 3, y1), fill=c(INK)); d.rectangle((x - 2, y1 - 2, x + 2, y1 - 1), fill=c(GAUGE, 0.75))
+
+
+def bluetooth_screen(d):
+    panel(d, 12, 49, 115, 152, HEADER, 3)
+    cassette(d, 22, 73)
+    panel(d, 120, 49, 331, 152, CARD, 3)
+    gauge(d)
+
+
+def bar_filling(i):
+    """The unit scales this picture to the played part (0 to 403 x 8 pixels), so its five-row bands become one row each."""
+    w, h = load(i).size
+    assert w > 403 and h == 40, "the unit would cut a narrower picture into three pieces"
+    image = Image.new("RGBA", (w, h))
+    d = ImageDraw.Draw(image)
+    tip = w - 10
+    for k, colour in enumerate(SUNSET):
+        x0, x1 = tip * k // len(SUNSET), tip * (k + 1) // len(SUNSET) - 1
+        for y0, y1, shade in ((0, 9, tone(colour, 1, 46)), (10, 29, tone(colour)), (30, 39, tone(colour, 0.70))):
+            d.rectangle((x0, y0, x1, y1), fill=shade)
+    d.rectangle((tip, 0, w, h), fill=(255, 255, 255, 255))
+    new[i], kind[i] = image, "surface"
+
+
+def turning_reels(i):
+    """Looping GIF for the cassette window (screen pixels x 78..177, y 182..215), built like the unit's own animations."""
+    frames = []
+    for turn in range(4):
+        dots = Image.new("RGB", (84, 56))
+        cassette(ImageDraw.Draw(dots), 0, 0, turn)
+        frames.append(dots.crop((17, 18, 67, 35)).resize((100, 34), Image.NEAREST))
+    sheet = Image.new("RGB", (100, 34 * 4))
+    for k, frame in enumerate(frames):
+        sheet.paste(frame, (0, 34 * k))
+    colours = sheet.quantize(255, dither=Image.Dither.NONE)
+    palette = bytes((colours.getpalette() + [0] * 768)[:768])
+    out = b"GIF89a" + (100).to_bytes(2, "little") + (34).to_bytes(2, "little") + b"\xf7\x00\x00" + palette
+    out += b"\x21\xff\x0bNETSCAPE2.0\x03\x01\x00\x00\x00"
+    for k in range(4):
+        single = Image.fromarray(np.asarray(colours)[34 * k:34 * (k + 1)], "P")
+        single.putpalette(list(palette))
+        stream = io.BytesIO()
+        single.save(stream, "GIF", optimize=False, interlace=0)
+        data = stream.getvalue()
+        at = 13 + 3 * 2 ** ((data[10] & 7) + 1)  # behind the palette
+        while data[at] == 0x21:
+            at += 2
+            while data[at]:
+                at += data[at] + 1
+            at += 1
+        assert data[at] == 0x2C and not data[at + 9] & 0xC0 and data[at + 10] == 8, "unexpected GIF"
+        out += b"\x21\xf9\x04\x04\x14\x00\x00\x00" + data[at:-1]  # 0.2 seconds per picture
+    ready[i], kind[i] = out + b";", "animation"
+
+
+backdrop("mn/P16_bmp/P16_MN_0061.bmp", radio_screen)
+backdrop("mn/P16_bmp/P16_MN_0057.bmp", bluetooth_screen)
+bar_filling(ID["mn/P08_gif/P08_MN_0914.gif"])
+turning_reels(ID["om/P08_Agif/P08_A_OM_0006.gif"])
 
 
 def small(code, paint):
@@ -726,7 +838,7 @@ def encode(i, image):
 
 
 paths.BUILD.mkdir(parents=True, exist_ok=True)
-result = A.rebuild({i: encode(i, image) for i, image in new.items()})
+result = A.rebuild({**{i: encode(i, image) for i, image in new.items()}, **ready})
 paths.ARTWORK.write_bytes(result)
 print("image.iarc", len(result), "bytes, sha256", paths.sha256(paths.ARTWORK))
 print("replaced:", {k: list(kind.values()).count(k) for k in sorted(set(kind.values()))})

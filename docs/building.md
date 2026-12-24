@@ -63,7 +63,8 @@ python tools/preview.py
 ```
 
 The first two unpack the new files with the unit's own routine in an interpreter (up to a minute each). The third
-compares the patched clock with Python's calendar. The last one draws the radio and Bluetooth screens to `build/preview`.
+compares the patched clock with Python's calendar. The last one draws the radio and Bluetooth screens to `build/preview` and
+stops if parts of the Bluetooth screen overlap.
 
 ## The steps
 
@@ -71,10 +72,10 @@ compares the patched clock with Python's calendar. The last one draws the radio 
 |---|---|
 | `extract.py` | takes the text database, the layouts and a font out of your platform image |
 | `build_translation.py` | fills in the English texts; lists all of them in `build/replacements.tsv` |
-| `build_layout.py` | moves the radio elements and adds three templates |
+| `build_layout.py` | moves the radio and Bluetooth elements and adds eight templates |
 | `build_platform.py` | puts texts, layouts, radio and clock changes into the image and rebuilds the checksums |
 | `build_artwork.py` | draws the new pictures into `image.iarc` |
-| `verify_artwork.py` | checks that names, sizes and formats are unchanged |
+| `verify_artwork.py` | checks that names, sizes and formats are unchanged (one animation is allowed another size) |
 | `build_card.py` | assembles the complete card and checks it against the manifests |
 
 To look around in the firmware: `sh4re.py` (disassembler) and `layouts.py` (screen positions).

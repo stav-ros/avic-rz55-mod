@@ -5,9 +5,9 @@ import sys
 import paths
 
 KNOWN_GOOD = {  # what ran on the real unit on 2026-12-24 (all options at their defaults)
-    paths.PLATFORM / "PS140PLT.PRG": "413b866f4a1d9a61ff31b4531af58730bc7de16c2e7f581c6720f24ed6f17569",
-    paths.PLATFORM / "PS140PLT.VER": "cf8da5c4ce5e67fdbf9f5a9e9dbda987e17b1e64ed5c2cbac9287948cc3e6563",
-    paths.ARTWORK: "00d478d4efd23bd3ddaa4e22a201e80691eda754db7ff4ccba11e4ad2f1aaf9c",
+    paths.PLATFORM / "PS140PLT.PRG": "2b2896bd28dc0b2552db55d1aeb709b9ac561d4e9a462e0d07c1c3e07060f4a5",
+    paths.PLATFORM / "PS140PLT.VER": "fe1d9e01ba245419cd38ccbea4e278321006023a9494deda5ca44b39bcd1e205",
+    paths.ARTWORK: "2bff3aef32d98c1fdea2db7f59632424a068b138e66c1f74f9c153fc17a2051b",
 }
 
 
